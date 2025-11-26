@@ -6,5 +6,10 @@
 
     End Sub
 
+    Private Sub Button6_Click(sender As Object, e As EventArgs) Handles Button6.Click
+        Dim f As New Form3
+        Form2.Show()
+        Form1.Hide()
 
+    End Sub
 End Class
