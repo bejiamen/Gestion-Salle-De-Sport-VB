@@ -31,7 +31,7 @@ Partial Class Form2
         Button1.Name = "Button1"
         Button1.Size = New Size(569, 190)
         Button1.TabIndex = 0
-        Button1.Text = "beji yaaatek asba"
+        Button1.Text = "azebzaerzaerazeraz"
         Button1.UseVisualStyleBackColor = True
         ' 
         ' Form2
