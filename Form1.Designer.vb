@@ -30,6 +30,7 @@ Partial Class Form1
         Button6 = New Button()
         Label1 = New Label()
         FolderBrowserDialog1 = New FolderBrowserDialog()
+        Button7 = New Button()
         SuspendLayout()
         ' 
         ' Button1
@@ -101,11 +102,21 @@ Partial Class Form1
         Label1.TabIndex = 6
         Label1.Text = "JII ATHLETIC"
         ' 
+        ' Button7
+        ' 
+        Button7.Location = New Point(189, 246)
+        Button7.Name = "Button7"
+        Button7.Size = New Size(75, 23)
+        Button7.TabIndex = 7
+        Button7.Text = "Button7"
+        Button7.UseVisualStyleBackColor = True
+        ' 
         ' Form1
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(630, 523)
+        Controls.Add(Button7)
         Controls.Add(Label1)
         Controls.Add(Button6)
         Controls.Add(Button5)
@@ -126,5 +137,6 @@ Partial Class Form1
     Friend WithEvents Button6 As Button
     Friend WithEvents Label1 As Label
     Friend WithEvents FolderBrowserDialog1 As FolderBrowserDialog
+    Friend WithEvents Button7 As Button
 
 End Class
