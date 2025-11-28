@@ -24,12 +24,12 @@ Partial Class Form1
     Private Sub InitializeComponent()
         FolderBrowserDialog1 = New FolderBrowserDialog()
         Label1 = New Label()
-        Button30 = New Button()
-        Button2 = New Button()
-        Button3 = New Button()
-        Button4 = New Button()
-        Button5 = New Button()
-        Button6 = New Button()
+        BtnAbonnes = New Button()
+        BtnPersonnel = New Button()
+        BtnActivites = New Button()
+        BtnPlannings = New Button()
+        BtnPaiements = New Button()
+        BtnQuitter = New Button()
         SuspendLayout()
         ' 
         ' Label1
@@ -41,59 +41,59 @@ Partial Class Form1
         Label1.TabIndex = 0
         Label1.Text = "Menu Principal - Salle de Sport"
         ' 
-        ' Button30
+        ' BtnAbonnes
         ' 
-        Button30.Location = New Point(103, 111)
-        Button30.Name = "Button30"
-        Button30.Size = New Size(363, 42)
-        Button30.TabIndex = 1
-        Button30.Text = "Gestion des Abonnés"
-        Button30.UseVisualStyleBackColor = True
+        BtnAbonnes.Location = New Point(103, 111)
+        BtnAbonnes.Name = "BtnAbonnes"
+        BtnAbonnes.Size = New Size(363, 42)
+        BtnAbonnes.TabIndex = 1
+        BtnAbonnes.Text = "Gestion des Abonnés"
+        BtnAbonnes.UseVisualStyleBackColor = True
         ' 
-        ' Button2
+        ' BtnPersonnel
         ' 
-        Button2.Location = New Point(103, 174)
-        Button2.Name = "Button2"
-        Button2.Size = New Size(363, 43)
-        Button2.TabIndex = 2
-        Button2.Text = "Gestion du Personnel"
-        Button2.UseVisualStyleBackColor = True
+        BtnPersonnel.Location = New Point(103, 174)
+        BtnPersonnel.Name = "BtnPersonnel"
+        BtnPersonnel.Size = New Size(363, 43)
+        BtnPersonnel.TabIndex = 2
+        BtnPersonnel.Text = "Gestion du Personnel"
+        BtnPersonnel.UseVisualStyleBackColor = True
         ' 
-        ' Button3
+        ' BtnActivites
         ' 
-        Button3.Location = New Point(103, 234)
-        Button3.Name = "Button3"
-        Button3.Size = New Size(363, 39)
-        Button3.TabIndex = 3
-        Button3.Text = "Activités Sportives"
-        Button3.UseVisualStyleBackColor = True
+        BtnActivites.Location = New Point(103, 234)
+        BtnActivites.Name = "BtnActivites"
+        BtnActivites.Size = New Size(363, 39)
+        BtnActivites.TabIndex = 3
+        BtnActivites.Text = "Activités Sportives"
+        BtnActivites.UseVisualStyleBackColor = True
         ' 
-        ' Button4
+        ' BtnPlannings
         ' 
-        Button4.Location = New Point(103, 286)
-        Button4.Name = "Button4"
-        Button4.Size = New Size(363, 43)
-        Button4.TabIndex = 4
-        Button4.Text = "Gestion des Plannings"
-        Button4.UseVisualStyleBackColor = True
+        BtnPlannings.Location = New Point(103, 286)
+        BtnPlannings.Name = "BtnPlannings"
+        BtnPlannings.Size = New Size(363, 43)
+        BtnPlannings.TabIndex = 4
+        BtnPlannings.Text = "Gestion des Plannings"
+        BtnPlannings.UseVisualStyleBackColor = True
         ' 
-        ' Button5
+        ' BtnPaiements
         ' 
-        Button5.Location = New Point(103, 346)
-        Button5.Name = "Button5"
-        Button5.Size = New Size(363, 45)
-        Button5.TabIndex = 5
-        Button5.Text = "Abonnements & Paiements"
-        Button5.UseVisualStyleBackColor = True
+        BtnPaiements.Location = New Point(103, 346)
+        BtnPaiements.Name = "BtnPaiements"
+        BtnPaiements.Size = New Size(363, 45)
+        BtnPaiements.TabIndex = 5
+        BtnPaiements.Text = "Abonnements & Paiements"
+        BtnPaiements.UseVisualStyleBackColor = True
         ' 
-        ' Button6
+        ' BtnQuitter
         ' 
-        Button6.Location = New Point(39, 449)
-        Button6.Name = "Button6"
-        Button6.Size = New Size(544, 58)
-        Button6.TabIndex = 6
-        Button6.Text = "Quitter"
-        Button6.UseVisualStyleBackColor = True
+        BtnQuitter.Location = New Point(39, 449)
+        BtnQuitter.Name = "BtnQuitter"
+        BtnQuitter.Size = New Size(544, 58)
+        BtnQuitter.TabIndex = 6
+        BtnQuitter.Text = "Quitter"
+        BtnQuitter.UseVisualStyleBackColor = True
         ' 
         ' Form1
         ' 
@@ -102,12 +102,12 @@ Partial Class Form1
         BackColor = SystemColors.ButtonFace
         BackgroundImageLayout = ImageLayout.Stretch
         ClientSize = New Size(610, 531)
-        Controls.Add(Button6)
-        Controls.Add(Button5)
-        Controls.Add(Button4)
-        Controls.Add(Button3)
-        Controls.Add(Button2)
-        Controls.Add(Button30)
+        Controls.Add(BtnQuitter)
+        Controls.Add(BtnPaiements)
+        Controls.Add(BtnPlannings)
+        Controls.Add(BtnActivites)
+        Controls.Add(BtnPersonnel)
+        Controls.Add(BtnAbonnes)
         Controls.Add(Label1)
         Name = "Form1"
         Text = "accueil"
@@ -115,11 +115,11 @@ Partial Class Form1
     End Sub
     Friend WithEvents FolderBrowserDialog1 As FolderBrowserDialog
     Friend WithEvents Label1 As Label
-    Friend WithEvents Button30 As Button
-    Friend WithEvents Button2 As Button
-    Friend WithEvents Button3 As Button
-    Friend WithEvents Button4 As Button
-    Friend WithEvents Button5 As Button
-    Friend WithEvents Button6 As Button
+    Friend WithEvents BtnAbonnes As Button
+    Friend WithEvents BtnPersonnel As Button
+    Friend WithEvents BtnActivites As Button
+    Friend WithEvents BtnPlannings As Button
+    Friend WithEvents BtnPaiements As Button
+    Friend WithEvents BtnQuitter As Button
 
 End Class

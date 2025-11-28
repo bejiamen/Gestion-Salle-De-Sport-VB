@@ -1,53 +1,45 @@
-﻿Public Class Form1
+﻿
+Public Class Form1
 
-
-    ' Button1 → Gestion des Abonnés
-    Private Sub Button1_Click(sender As Object, e As EventArgs) Handles Button30.Click
+    ' BtnAbonnes → Gestion des Abonnés
+    Private Sub BtnAbonnes_Click(sender As Object, e As EventArgs) Handles BtnAbonnes.Click
         Dim f As New Form2()
         f.Show()
         Me.Hide()
     End Sub
 
-    ' Button2 → Gestion du Personnel
-    Private Sub Button2_Click(sender As Object, e As EventArgs) Handles Button2.Click
-        '  Dim f As New Form3()
-        ' f.Show()
+    ' BtnPersonnel → Gestion du Personnel
+    Private Sub BtnPersonnel_Click(sender As Object, e As EventArgs) Handles BtnPersonnel.Click
+        'Dim f As New Form3()
+        'f.Show()
         'Me.Hide()
     End Sub
 
-    ' Button3 → Activités Sportives
-    Private Sub Button3_Click(sender As Object, e As EventArgs) Handles Button3.Click
+    ' BtnActivites → Activités Sportives
+    Private Sub BtnActivites_Click(sender As Object, e As EventArgs) Handles BtnActivites.Click
         'Dim f As New Form4()
         'f.Show()
         'Me.Hide()
     End Sub
 
-    ' Button4 → Gestion des Plannings
-    Private Sub Button4_Click(sender As Object, e As EventArgs) Handles Button4.Click
-        ' Dim f As New Form5()
+    ' BtnPlannings → Gestion des Plannings
+    Private Sub BtnPlannings_Click(sender As Object, e As EventArgs) Handles BtnPlannings.Click
+        'Dim f As New Form5()
         'f.Show()
-        ' Me.Hide()
-    End Sub
-
-    ' Button5 → Abonnements & Paiements
-    Private Sub Button5_Click(sender As Object, e As EventArgs) Handles Button5.Click
-        '  Dim f As New Form6()
-        ' f.Show()
         'Me.Hide()
     End Sub
 
-    ' Button6 → Quitter
-    Private Sub Button6_Click(sender As Object, e As EventArgs) Handles Button6.Click
-        Me.Close()
+    ' BtnPaiements → Abonnements & Paiements
+    Private Sub BtnPaiements_Click(sender As Object, e As EventArgs) Handles BtnPaiements.Click
+        'Dim f As New Form6()
+        'f.Show()
+        'Me.Hide()
     End Sub
 
-    Private Sub Button7_Click(sender As Object, e As EventArgs)
-        Dim menu As New Form1
-        menu.Show()
-        Close()
+    ' BtnQuitter → Quitter l'application proprement
+    Private Sub BtnQuitter_Click(sender As Object, e As EventArgs) Handles BtnQuitter.Click
+        Application.Exit()
     End Sub
 
-    Private Sub Form1_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
-    End Sub
 End Class
