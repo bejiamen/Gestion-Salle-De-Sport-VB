@@ -22,121 +22,104 @@ Partial Class Form1
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
-        Button1 = New Button()
+        FolderBrowserDialog1 = New FolderBrowserDialog()
+        Label1 = New Label()
+        Button30 = New Button()
         Button2 = New Button()
         Button3 = New Button()
         Button4 = New Button()
         Button5 = New Button()
         Button6 = New Button()
-        Label1 = New Label()
-        FolderBrowserDialog1 = New FolderBrowserDialog()
-        Button7 = New Button()
         SuspendLayout()
         ' 
-        ' Button1
+        ' Label1
         ' 
-        Button1.Location = New Point(64, 155)
-        Button1.Name = "Button1"
-        Button1.Size = New Size(117, 59)
-        Button1.TabIndex = 0
-        Button1.Tag = "btnAbonnes"
-        Button1.Text = "Gestion abonnés"
-        Button1.UseVisualStyleBackColor = True
+        Label1.Font = New Font("Segoe UI", 24F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label1.Location = New Point(61, 35)
+        Label1.Name = "Label1"
+        Label1.Size = New Size(522, 52)
+        Label1.TabIndex = 0
+        Label1.Text = "Menu Principal - Salle de Sport"
+        ' 
+        ' Button30
+        ' 
+        Button30.Location = New Point(103, 111)
+        Button30.Name = "Button30"
+        Button30.Size = New Size(363, 42)
+        Button30.TabIndex = 1
+        Button30.Text = "Gestion des Abonnés"
+        Button30.UseVisualStyleBackColor = True
         ' 
         ' Button2
         ' 
-        Button2.Location = New Point(249, 328)
+        Button2.Location = New Point(103, 174)
         Button2.Name = "Button2"
-        Button2.Size = New Size(117, 74)
-        Button2.TabIndex = 1
-        Button2.Tag = "btnAbonnes"
-        Button2.Text = "Gestion abonnés"
+        Button2.Size = New Size(363, 43)
+        Button2.TabIndex = 2
+        Button2.Text = "Gestion du Personnel"
         Button2.UseVisualStyleBackColor = True
         ' 
         ' Button3
         ' 
-        Button3.Location = New Point(64, 328)
+        Button3.Location = New Point(103, 234)
         Button3.Name = "Button3"
-        Button3.Size = New Size(117, 74)
-        Button3.TabIndex = 2
-        Button3.Tag = "btnAbonnes"
-        Button3.Text = "Gestion abonnés"
+        Button3.Size = New Size(363, 39)
+        Button3.TabIndex = 3
+        Button3.Text = "Activités Sportives"
         Button3.UseVisualStyleBackColor = True
         ' 
         ' Button4
         ' 
-        Button4.Location = New Point(433, 328)
+        Button4.Location = New Point(103, 286)
         Button4.Name = "Button4"
-        Button4.Size = New Size(117, 74)
-        Button4.TabIndex = 3
-        Button4.Tag = "btnAbonnes"
-        Button4.Text = "Gestion abonnés"
+        Button4.Size = New Size(363, 43)
+        Button4.TabIndex = 4
+        Button4.Text = "Gestion des Plannings"
         Button4.UseVisualStyleBackColor = True
         ' 
         ' Button5
         ' 
-        Button5.Location = New Point(433, 155)
+        Button5.Location = New Point(103, 346)
         Button5.Name = "Button5"
-        Button5.Size = New Size(117, 59)
-        Button5.TabIndex = 4
-        Button5.Tag = "btnAbonnes"
-        Button5.Text = "Gestion abonnés"
+        Button5.Size = New Size(363, 45)
+        Button5.TabIndex = 5
+        Button5.Text = "Abonnements & Paiements"
         Button5.UseVisualStyleBackColor = True
         ' 
         ' Button6
         ' 
-        Button6.Location = New Point(249, 155)
+        Button6.Location = New Point(39, 449)
         Button6.Name = "Button6"
-        Button6.Size = New Size(117, 59)
-        Button6.TabIndex = 5
-        Button6.Tag = "btnAbonnes"
-        Button6.Text = "Gestion abonnés"
+        Button6.Size = New Size(544, 58)
+        Button6.TabIndex = 6
+        Button6.Text = "Quitter"
         Button6.UseVisualStyleBackColor = True
-        ' 
-        ' Label1
-        ' 
-        Label1.Anchor = AnchorStyles.Bottom
-        Label1.Location = New Point(266, 39)
-        Label1.Name = "Label1"
-        Label1.Size = New Size(181, 28)
-        Label1.TabIndex = 6
-        Label1.Text = "JII ATHLETIC"
-        ' 
-        ' Button7
-        ' 
-        Button7.Location = New Point(189, 246)
-        Button7.Name = "Button7"
-        Button7.Size = New Size(75, 23)
-        Button7.TabIndex = 7
-        Button7.Text = "Button7"
-        Button7.UseVisualStyleBackColor = True
         ' 
         ' Form1
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(630, 523)
-        Controls.Add(Button7)
-        Controls.Add(Label1)
+        BackColor = SystemColors.ButtonFace
+        BackgroundImageLayout = ImageLayout.Stretch
+        ClientSize = New Size(610, 531)
         Controls.Add(Button6)
         Controls.Add(Button5)
         Controls.Add(Button4)
         Controls.Add(Button3)
         Controls.Add(Button2)
-        Controls.Add(Button1)
+        Controls.Add(Button30)
+        Controls.Add(Label1)
         Name = "Form1"
         Text = "accueil"
         ResumeLayout(False)
     End Sub
-
-    Friend WithEvents Button1 As Button
+    Friend WithEvents FolderBrowserDialog1 As FolderBrowserDialog
+    Friend WithEvents Label1 As Label
+    Friend WithEvents Button30 As Button
     Friend WithEvents Button2 As Button
     Friend WithEvents Button3 As Button
     Friend WithEvents Button4 As Button
     Friend WithEvents Button5 As Button
     Friend WithEvents Button6 As Button
-    Friend WithEvents Label1 As Label
-    Friend WithEvents FolderBrowserDialog1 As FolderBrowserDialog
-    Friend WithEvents Button7 As Button
 
 End Class
