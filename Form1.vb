@@ -1,9 +1,9 @@
 ﻿
-Public Class Form1
+Public Class acceuil
 
     ' BtnAbonnes → Gestion des Abonnés
     Private Sub BtnAbonnes_Click(sender As Object, e As EventArgs) Handles BtnAbonnes.Click
-        Dim f As New Form2()
+        Dim f As New FormAbonnés()
         f.Show()
         Me.Hide()
     End Sub

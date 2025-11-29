@@ -1,5 +1,5 @@
 ﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
-Partial Class Form2
+Partial Class FormAbonnés
     Inherits System.Windows.Forms.Form
 
     'Form remplace la méthode Dispose pour nettoyer la liste des composants.
@@ -22,28 +22,233 @@ Partial Class Form2
     'Ne la modifiez pas à l'aide de l'éditeur de code.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
-        Button1 = New Button()
+        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(FormAbonnés))
+        BtnModifier = New Button()
+        BtnAjouter = New Button()
+        BtnSupprimer = New Button()
+        TxtNom = New TextBox()
+        TxtPrenom = New TextBox()
+        TxtDateNaissance = New TextBox()
+        TxtCin = New TextBox()
+        TxtAdresse = New TextBox()
+        Label1 = New Label()
+        Label2 = New Label()
+        Label3 = New Label()
+        Label4 = New Label()
+        Label5 = New Label()
+        Label6 = New Label()
+        TxtTel = New TextBox()
+        BtnRetour = New Button()
+        BtnRechercher = New Button()
+        ResultatLabel = New Label()
+        DgvAbonnes = New DataGridView()
+        CType(DgvAbonnes, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
         ' 
-        ' Button1
+        ' BtnModifier
         ' 
-        Button1.Location = New Point(127, 95)
-        Button1.Name = "Button1"
-        Button1.Size = New Size(569, 190)
-        Button1.TabIndex = 0
-        Button1.Text = "azebzaerzaerazeraz"
-        Button1.UseVisualStyleBackColor = True
+        BtnModifier.Location = New Point(439, 71)
+        BtnModifier.Name = "BtnModifier"
+        BtnModifier.Size = New Size(150, 50)
+        BtnModifier.TabIndex = 0
+        BtnModifier.Text = "Modifier"
+        BtnModifier.TextImageRelation = TextImageRelation.ImageBeforeText
+        BtnModifier.UseVisualStyleBackColor = True
         ' 
-        ' Form2
+        ' BtnAjouter
+        ' 
+        BtnAjouter.Location = New Point(629, 71)
+        BtnAjouter.Name = "BtnAjouter"
+        BtnAjouter.Size = New Size(150, 50)
+        BtnAjouter.TabIndex = 1
+        BtnAjouter.Text = "Ajouter"
+        BtnAjouter.UseVisualStyleBackColor = True
+        ' 
+        ' BtnSupprimer
+        ' 
+        BtnSupprimer.Location = New Point(439, 136)
+        BtnSupprimer.Name = "BtnSupprimer"
+        BtnSupprimer.Size = New Size(150, 50)
+        BtnSupprimer.TabIndex = 2
+        BtnSupprimer.Text = "Supprimer"
+        BtnSupprimer.UseVisualStyleBackColor = True
+        ' 
+        ' TxtNom
+        ' 
+        TxtNom.Location = New Point(151, 68)
+        TxtNom.Name = "TxtNom"
+        TxtNom.Size = New Size(243, 23)
+        TxtNom.TabIndex = 3
+        ' 
+        ' TxtPrenom
+        ' 
+        TxtPrenom.Location = New Point(151, 113)
+        TxtPrenom.Name = "TxtPrenom"
+        TxtPrenom.Size = New Size(243, 23)
+        TxtPrenom.TabIndex = 4
+        ' 
+        ' TxtDateNaissance
+        ' 
+        TxtDateNaissance.Location = New Point(151, 151)
+        TxtDateNaissance.Name = "TxtDateNaissance"
+        TxtDateNaissance.Size = New Size(243, 23)
+        TxtDateNaissance.TabIndex = 5
+        ' 
+        ' TxtCin
+        ' 
+        TxtCin.Location = New Point(151, 195)
+        TxtCin.Name = "TxtCin"
+        TxtCin.Size = New Size(243, 23)
+        TxtCin.TabIndex = 6
+        ' 
+        ' TxtAdresse
+        ' 
+        TxtAdresse.Location = New Point(151, 233)
+        TxtAdresse.Name = "TxtAdresse"
+        TxtAdresse.Size = New Size(243, 23)
+        TxtAdresse.TabIndex = 7
+        ' 
+        ' Label1
+        ' 
+        Label1.Location = New Point(45, 71)
+        Label1.Name = "Label1"
+        Label1.Size = New Size(100, 23)
+        Label1.TabIndex = 8
+        Label1.Text = "Nom :"
+        ' 
+        ' Label2
+        ' 
+        Label2.Location = New Point(45, 113)
+        Label2.Name = "Label2"
+        Label2.Size = New Size(100, 23)
+        Label2.TabIndex = 9
+        Label2.Text = "Prénom : "
+        ' 
+        ' Label3
+        ' 
+        Label3.Location = New Point(45, 151)
+        Label3.Name = "Label3"
+        Label3.Size = New Size(100, 23)
+        Label3.TabIndex = 10
+        Label3.Text = "Date Naiss :"
+        ' 
+        ' Label4
+        ' 
+        Label4.Location = New Point(45, 195)
+        Label4.Name = "Label4"
+        Label4.Size = New Size(100, 23)
+        Label4.TabIndex = 11
+        Label4.Text = "CIN : "
+        ' 
+        ' Label5
+        ' 
+        Label5.Location = New Point(45, 233)
+        Label5.Name = "Label5"
+        Label5.Size = New Size(100, 23)
+        Label5.TabIndex = 12
+        Label5.Text = "Adresse : "
+        ' 
+        ' Label6
+        ' 
+        Label6.Location = New Point(45, 277)
+        Label6.Name = "Label6"
+        Label6.Size = New Size(100, 23)
+        Label6.TabIndex = 13
+        Label6.Text = "Téléphone :"
+        ' 
+        ' TxtTel
+        ' 
+        TxtTel.Location = New Point(151, 277)
+        TxtTel.Name = "TxtTel"
+        TxtTel.Size = New Size(243, 23)
+        TxtTel.TabIndex = 14
+        ' 
+        ' BtnRetour
+        ' 
+        BtnRetour.BackgroundImage = CType(resources.GetObject("BtnRetour.BackgroundImage"), Image)
+        BtnRetour.BackgroundImageLayout = ImageLayout.Stretch
+        BtnRetour.FlatStyle = FlatStyle.Flat
+        BtnRetour.Location = New Point(720, 403)
+        BtnRetour.Name = "BtnRetour"
+        BtnRetour.Size = New Size(68, 44)
+        BtnRetour.TabIndex = 15
+        BtnRetour.UseVisualStyleBackColor = True
+        ' 
+        ' BtnRechercher
+        ' 
+        BtnRechercher.Location = New Point(629, 136)
+        BtnRechercher.Name = "BtnRechercher"
+        BtnRechercher.Size = New Size(150, 50)
+        BtnRechercher.TabIndex = 16
+        BtnRechercher.Text = "Recherche"
+        BtnRechercher.UseVisualStyleBackColor = True
+        ' 
+        ' ResultatLabel
+        ' 
+        ResultatLabel.Location = New Point(61, 360)
+        ResultatLabel.Name = "ResultatLabel"
+        ResultatLabel.Size = New Size(333, 64)
+        ResultatLabel.TabIndex = 17
+        ' 
+        ' DgvAbonnes
+        ' 
+        DgvAbonnes.BackgroundColor = SystemColors.ButtonFace
+        DgvAbonnes.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
+        DgvAbonnes.Location = New Point(439, 211)
+        DgvAbonnes.Name = "DgvAbonnes"
+        DgvAbonnes.ReadOnly = True
+        DgvAbonnes.SelectionMode = DataGridViewSelectionMode.FullRowSelect
+        DgvAbonnes.Size = New Size(364, 186)
+        DgvAbonnes.TabIndex = 18
+        ' 
+        ' FormAbonnés
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(800, 450)
-        Controls.Add(Button1)
-        Name = "Form2"
+        ClientSize = New Size(821, 450)
+        Controls.Add(DgvAbonnes)
+        Controls.Add(ResultatLabel)
+        Controls.Add(BtnRechercher)
+        Controls.Add(BtnRetour)
+        Controls.Add(TxtTel)
+        Controls.Add(Label6)
+        Controls.Add(Label5)
+        Controls.Add(Label4)
+        Controls.Add(Label3)
+        Controls.Add(Label2)
+        Controls.Add(Label1)
+        Controls.Add(TxtAdresse)
+        Controls.Add(TxtCin)
+        Controls.Add(TxtDateNaissance)
+        Controls.Add(TxtPrenom)
+        Controls.Add(TxtNom)
+        Controls.Add(BtnSupprimer)
+        Controls.Add(BtnAjouter)
+        Controls.Add(BtnModifier)
+        Name = "FormAbonnés"
         Text = "FormAbonnés"
+        CType(DgvAbonnes, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
+        PerformLayout()
     End Sub
 
-    Friend WithEvents Button1 As Button
+    Friend WithEvents BtnModifier As Button
+    Friend WithEvents BtnAjouter As Button
+    Friend WithEvents BtnSupprimer As Button
+    Friend WithEvents TxtNom As TextBox
+    Friend WithEvents TxtPrenom As TextBox
+    Friend WithEvents TxtDateNaissance As TextBox
+    Friend WithEvents TxtCin As TextBox
+    Friend WithEvents TxtAdresse As TextBox
+    Friend WithEvents Label1 As Label
+    Friend WithEvents Label2 As Label
+    Friend WithEvents Label3 As Label
+    Friend WithEvents Label4 As Label
+    Friend WithEvents Label5 As Label
+    Friend WithEvents Label6 As Label
+    Friend WithEvents TxtTel As TextBox
+    Friend WithEvents BtnRetour As Button
+    Friend WithEvents BtnRechercher As Button
+    Friend WithEvents ResultatLabel As Label
+    Friend WithEvents DgvAbonnes As DataGridView
 End Class

@@ -1,5 +1,5 @@
 ﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
-Partial Class Form1
+Partial Class acceuil
     Inherits System.Windows.Forms.Form
 
     'Form overrides dispose to clean up the component list.
@@ -95,7 +95,7 @@ Partial Class Form1
         BtnQuitter.Text = "Quitter"
         BtnQuitter.UseVisualStyleBackColor = True
         ' 
-        ' Form1
+        ' acceuil
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
@@ -109,8 +109,8 @@ Partial Class Form1
         Controls.Add(BtnPersonnel)
         Controls.Add(BtnAbonnes)
         Controls.Add(Label1)
-        Name = "Form1"
-        Text = "accueil"
+        Name = "acceuil"
+        Text = "acceuil"
         ResumeLayout(False)
     End Sub
     Friend WithEvents FolderBrowserDialog1 As FolderBrowserDialog
