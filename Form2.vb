@@ -35,7 +35,7 @@
     End Sub
 
     ' ✅ Validation des champs
-    Private Function ValiderChamps() As Boolean
+    Private Function ValiderChamps(Optional isModification As Boolean = False, Optional currentCin As String = "", Optional currentEmail As String = "", Optional currentTel As String = "") As Boolean
         ' Réinitialiser les bordures
         TxtNom.BackColor = Color.White
         TxtPrenom.BackColor = Color.White
@@ -46,6 +46,7 @@
 
         Dim erreurs As New List(Of String)
 
+        ' Vérification des champs obligatoires
         If TxtNom.Text.Trim() = "" Then
             erreurs.Add("Nom manquant.")
             TxtNom.BackColor = Color.LightPink
@@ -77,6 +78,38 @@
             TxtAdresse.BackColor = Color.LightPink
         End If
 
+        ' 🔎 Vérification des doublons (CIN, Tel, Email déjà existants)
+        If System.IO.File.Exists("abonnes.txt") Then
+            Dim lignes = System.IO.File.ReadAllLines("abonnes.txt")
+            For Each ligne In lignes
+                Dim infos = ligne.Split(";"c)
+                If infos.Length = 6 Then
+                    Dim cin = infos(3)
+                    Dim email = infos(4)
+                    Dim tel = infos(5)
+
+                    ' ⚠️ En mode modification, on ignore la ligne actuelle
+                    If isModification AndAlso cin = currentCin AndAlso email = currentEmail AndAlso tel = currentTel Then
+                        Continue For
+                    End If
+
+                    If cin = TxtCin.Text.Trim() Then
+                        erreurs.Add("Un abonné avec ce CIN existe déjà.")
+                        TxtCin.BackColor = Color.LightPink
+                    End If
+                    If tel = TxtTel.Text.Trim() Then
+                        erreurs.Add("Un abonné avec ce téléphone existe déjà.")
+                        TxtTel.BackColor = Color.LightPink
+                    End If
+                    If email = TxtAdresse.Text.Trim() Then
+                        erreurs.Add("Un abonné avec cet email existe déjà.")
+                        TxtAdresse.BackColor = Color.LightPink
+                    End If
+                End If
+            Next
+        End If
+
+        ' Afficher erreurs si besoin
         If erreurs.Count > 0 Then
             ResultatLabel.Text = String.Join(Environment.NewLine, erreurs)
             ResultatLabel.ForeColor = Color.Red
@@ -85,6 +118,7 @@
 
         Return True
     End Function
+
 
     ' ✅ Nettoyage des champs
     Private Sub NettoyerChamps()
@@ -174,6 +208,75 @@
             TxtTel.Text = If(row.Cells("Tel").Value, "")
         End If
     End Sub
+    Private Sub BtnRecherche_Click(sender As Object, e As EventArgs) Handles BtnRechercher.Click
+        Dim lignes = System.IO.File.ReadAllLines("abonnes.txt")
+        Dim resultats As New List(Of String)
+
+        ' 🔎 Si CIN ou Email est saisi → recherche directe
+        If TxtCin.Text.Trim() <> "" Or TxtAdresse.Text.Trim() <> "" Then
+            For Each ligne In lignes
+                Dim infos = ligne.Split(";"c)
+                If infos.Length = 6 Then
+                    Dim cin = infos(3)
+                    Dim email = infos(4)
+                    If cin = TxtCin.Text.Trim() Or email = TxtAdresse.Text.Trim() Then
+                        resultats.Add(ligne)
+                    End If
+                End If
+            Next
+
+            If resultats.Count > 0 Then
+                ResultatLabel.Text = "✅ Abonné trouvé : " & resultats(0)
+                ResultatLabel.ForeColor = Color.Green
+            Else
+                ResultatLabel.Text = "❌ Cet abonné n'existe pas. Voulez-vous l'ajouter ?"
+                ResultatLabel.ForeColor = Color.Red
+            End If
+
+            ' 🔎 Sinon, recherche par Nom ou Prénom
+        ElseIf TxtNom.Text.Trim() <> "" Or TxtPrenom.Text.Trim() <> "" Then
+            For Each ligne In lignes
+                Dim infos = ligne.Split(";"c)
+                If infos.Length = 6 Then
+                    Dim nom = infos(0)
+                    Dim prenom = infos(1)
+                    If nom = TxtNom.Text.Trim() Or prenom = TxtPrenom.Text.Trim() Then
+                        resultats.Add(ligne)
+                    End If
+                End If
+            Next
+
+            If resultats.Count = 0 Then
+                ResultatLabel.Text = "❌ Cet abonné n'existe pas. Voulez-vous l'ajouter ?"
+                ResultatLabel.ForeColor = Color.Red
+            ElseIf resultats.Count = 1 Then
+                ' ✅ Un seul trouvé → on l’accepte directement
+                Dim infos = resultats(0).Split(";"c)
+                If infos.Length = 6 Then
+                    ResultatLabel.Text =
+                        "✅ Abonné trouvé :" & Environment.NewLine &
+                        "Nom : " & infos(0) & Environment.NewLine &
+                        "Prénom : " & infos(1) & Environment.NewLine &
+                        "Date de naissance : " & infos(2) & Environment.NewLine &
+                        "CIN : " & infos(3) & Environment.NewLine &
+                        "Adresse : " & infos(4) & Environment.NewLine &
+                        "Téléphone : " & infos(5)
+                    ResultatLabel.ForeColor = Color.Green
+                End If
+                ResultatLabel.ForeColor = Color.Green
+            Else
+                ' ⚠️ Plusieurs trouvés → demander CIN ou Email
+                ResultatLabel.Text = "⚠️ Plusieurs abonnés portent ce nom. Veuillez préciser le CIN ou l'Email."
+                ResultatLabel.ForeColor = Color.Orange
+            End If
+
+        Else
+            ResultatLabel.Text = "Veuillez entrer au moins un Nom, Prénom, CIN ou Email."
+            ResultatLabel.ForeColor = Color.Red
+        End If
+    End Sub
+
+
 
     ' ✅ Bouton Retour
     Private Sub BtnRetour_Click(sender As Object, e As EventArgs) Handles BtnRetour.Click

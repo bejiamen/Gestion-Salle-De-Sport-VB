@@ -185,9 +185,9 @@ Partial Class FormAbonnés
         ' 
         ' ResultatLabel
         ' 
-        ResultatLabel.Location = New Point(61, 360)
+        ResultatLabel.Location = New Point(12, 317)
         ResultatLabel.Name = "ResultatLabel"
-        ResultatLabel.Size = New Size(333, 64)
+        ResultatLabel.Size = New Size(405, 130)
         ResultatLabel.TabIndex = 17
         ' 
         ' DgvAbonnes
@@ -205,7 +205,7 @@ Partial Class FormAbonnés
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(821, 450)
+        ClientSize = New Size(1051, 597)
         Controls.Add(DgvAbonnes)
         Controls.Add(ResultatLabel)
         Controls.Add(BtnRechercher)
