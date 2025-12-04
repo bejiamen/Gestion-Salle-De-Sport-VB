@@ -17,9 +17,9 @@ Public Class acceuil
 
     ' BtnActivites → Activités Sportives
     Private Sub BtnActivites_Click(sender As Object, e As EventArgs) Handles BtnActivites.Click
-        'Dim f As New Form4()
-        'f.Show()
-        'Me.Hide()
+        Dim f As New Form_activité_sportif()
+        f.Show()
+        Me.Hide()
     End Sub
 
     ' BtnPlannings → Gestion des Plannings
