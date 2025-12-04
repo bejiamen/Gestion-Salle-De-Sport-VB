@@ -8,7 +8,7 @@
             Dim lignes = System.IO.File.ReadAllLines("abonnes.txt")
             For Each ligne In lignes
                 Dim infos = ligne.Split(";"c)
-                If infos.Length = 6 Then
+                If infos.Length = 7 Then
                     DgvAbonnes.Rows.Add(infos)
                 End If
             Next
@@ -25,8 +25,9 @@
         DgvAbonnes.Columns.Add("Prenom", "Prénom")
         DgvAbonnes.Columns.Add("DateNaissance", "Date Naiss")
         DgvAbonnes.Columns.Add("Cin", "CIN")
-        DgvAbonnes.Columns.Add("Adresse", "Adresse")
+        DgvAbonnes.Columns.Add("Adresse", "Email")
         DgvAbonnes.Columns.Add("Tel", "Téléphone")
+        DgvAbonnes.Columns.Add("Sex", "Sex")
 
         DgvAbonnes.ReadOnly = True
         DgvAbonnes.SelectionMode = DataGridViewSelectionMode.FullRowSelect
@@ -43,10 +44,46 @@
         TxtCin.BackColor = Color.White
         TxtAdresse.BackColor = Color.White
         TxtTel.BackColor = Color.White
+        Txtsex.BackColor = Color.White
 
         Dim erreurs As New List(Of String)
 
-        ' Vérification des champs obligatoires
+        ' Vérification des champs obligatoires  
+
+        ' verification du champ sexe    
+        If Txtsex.Text.Trim() = "" Then  'fonction Trim() pour supprimer les espaces avant et après la saisie   
+            erreurs.Add("tu n'as pas ecrit ton sex ! ")
+            Txtsex.BackColor = Color.LightPink
+        Else
+            Dim val As String = Txtsex.Text.ToLower().Trim()
+
+            If val = "femme" Then
+                ResultatLabel.Text = "Sexe détecté : femme"
+                ResultatLabel.ForeColor = Color.Green
+
+            ElseIf val = "homme" Then
+                ResultatLabel.Text = "Sexe détecté : homme"
+                ResultatLabel.ForeColor = Color.Green
+
+            ElseIf (val.StartsWith("f") Or val.StartsWith("fe") Or val.StartsWith("fa") Or val.StartsWith("pha")) Then
+                erreurs.Add("Tu voulais dire femme ?")
+                Txtsex.BackColor = Color.LightPink
+
+            ElseIf (val.StartsWith("ho") Or val.StartsWith("o")) Then
+                erreurs.Add("Tu voulais dire homme ?")
+                Txtsex.BackColor = Color.LightPink
+
+            Else
+                erreurs.Add("Sexe non reconnu")
+                Txtsex.BackColor = Color.LightPink
+            End If
+
+        End If
+
+
+
+
+        'verification des autres champs 
         If TxtNom.Text.Trim() = "" Then
             erreurs.Add("Nom manquant.")
             TxtNom.BackColor = Color.LightPink
@@ -58,7 +95,7 @@
         End If
 
         Dim dateValide As Date
-        If Not Date.TryParse(TxtDateNaissance.Text.Trim(), dateValide) Then
+        If Not Date.TryParse(TxtDateNaissance.Text.Trim(), dateValide) Then  'tryparse pour verifier si la date est valide
             erreurs.Add("Date de naissance invalide.")
             TxtDateNaissance.BackColor = Color.LightPink
         End If
@@ -83,7 +120,7 @@
             Dim lignes = System.IO.File.ReadAllLines("abonnes.txt")
             For Each ligne In lignes
                 Dim infos = ligne.Split(";"c)
-                If infos.Length = 6 Then
+                If infos.Length = 7 Then
                     Dim cin = infos(3)
                     Dim email = infos(4)
                     Dim tel = infos(5)
@@ -128,15 +165,16 @@
         TxtCin.Clear()
         TxtAdresse.Clear()
         TxtTel.Clear()
+        Txtsex.Clear()
     End Sub
 
     ' ✅ Bouton Ajouter
     Private Sub BtnAjouter_Click(sender As Object, e As EventArgs) Handles BtnAjouter.Click
         If Not ValiderChamps() Then Exit Sub
 
-        DgvAbonnes.Rows.Add(TxtNom.Text, TxtPrenom.Text, TxtDateNaissance.Text, TxtCin.Text, TxtAdresse.Text, TxtTel.Text)
+        DgvAbonnes.Rows.Add(TxtNom.Text, TxtPrenom.Text, TxtDateNaissance.Text, TxtCin.Text, TxtAdresse.Text, TxtTel.Text, Txtsex.Text)
 
-        Dim ligne = String.Join(";", {TxtNom.Text, TxtPrenom.Text, TxtDateNaissance.Text, TxtCin.Text, TxtAdresse.Text, TxtTel.Text})
+        Dim ligne = String.Join(";", {TxtNom.Text, TxtPrenom.Text, TxtDateNaissance.Text, TxtCin.Text, TxtAdresse.Text, TxtTel.Text, Txtsex.Text})
         System.IO.File.AppendAllText("abonnes.txt", ligne & Environment.NewLine)
 
         ResultatLabel.Text = "Abonné ajouté avec succès."
@@ -176,10 +214,14 @@
             Exit Sub
         End If
 
-        If Not ValiderChamps() Then Exit Sub
+        Dim currentCin = DgvAbonnes.SelectedRows(0).Cells("Cin").Value.ToString()
+        Dim currentEmail = DgvAbonnes.SelectedRows(0).Cells("adresse").Value.ToString()
+        Dim currentTel = DgvAbonnes.SelectedRows(0).Cells("Tel").Value.ToString()
+
+        If Not ValiderChamps(True, currentCin, currentEmail, currentTel) Then Exit Sub
 
         Dim index = DgvAbonnes.SelectedRows(0).Index
-        DgvAbonnes.Rows(index).SetValues(TxtNom.Text, TxtPrenom.Text, TxtDateNaissance.Text, TxtCin.Text, TxtAdresse.Text, TxtTel.Text)
+        DgvAbonnes.Rows(index).SetValues(TxtNom.Text, TxtPrenom.Text, TxtDateNaissance.Text, TxtCin.Text, TxtAdresse.Text, TxtTel.Text, Txtsex.Text)
 
         Dim lignes As New List(Of String)
         For Each row As DataGridViewRow In DgvAbonnes.Rows
@@ -204,10 +246,13 @@
             TxtPrenom.Text = If(row.Cells("Prenom").Value, "")
             TxtDateNaissance.Text = If(row.Cells("DateNaissance").Value, "")
             TxtCin.Text = If(row.Cells("Cin").Value, "")
-            TxtAdresse.Text = If(row.Cells("Adresse").Value, "")
+            TxtAdresse.Text = If(row.Cells("adresse").Value, "")
             TxtTel.Text = If(row.Cells("Tel").Value, "")
+            Txtsex.Text = If(row.Cells("Sex").Value, "")
+
         End If
     End Sub
+    ' ✅ Bouton Rechercher
     Private Sub BtnRecherche_Click(sender As Object, e As EventArgs) Handles BtnRechercher.Click
         Dim lignes = System.IO.File.ReadAllLines("abonnes.txt")
         Dim resultats As New List(Of String)
@@ -216,7 +261,7 @@
         If TxtCin.Text.Trim() <> "" Or TxtAdresse.Text.Trim() <> "" Then
             For Each ligne In lignes
                 Dim infos = ligne.Split(";"c)
-                If infos.Length = 6 Then
+                If infos.Length = 7 Then
                     Dim cin = infos(3)
                     Dim email = infos(4)
                     If cin = TxtCin.Text.Trim() Or email = TxtAdresse.Text.Trim() Then
@@ -237,7 +282,7 @@
         ElseIf TxtNom.Text.Trim() <> "" Or TxtPrenom.Text.Trim() <> "" Then
             For Each ligne In lignes
                 Dim infos = ligne.Split(";"c)
-                If infos.Length = 6 Then
+                If infos.Length = 7 Then
                     Dim nom = infos(0)
                     Dim prenom = infos(1)
                     If nom = TxtNom.Text.Trim() Or prenom = TxtPrenom.Text.Trim() Then
@@ -252,15 +297,16 @@
             ElseIf resultats.Count = 1 Then
                 ' ✅ Un seul trouvé → on l’accepte directement
                 Dim infos = resultats(0).Split(";"c)
-                If infos.Length = 6 Then
+                If infos.Length = 7 Then
                     ResultatLabel.Text =
                         "✅ Abonné trouvé :" & Environment.NewLine &
                         "Nom : " & infos(0) & Environment.NewLine &
                         "Prénom : " & infos(1) & Environment.NewLine &
                         "Date de naissance : " & infos(2) & Environment.NewLine &
                         "CIN : " & infos(3) & Environment.NewLine &
-                        "Adresse : " & infos(4) & Environment.NewLine &
-                        "Téléphone : " & infos(5)
+                        "Email : " & infos(4) & Environment.NewLine &
+                        "Téléphone : " & infos(5) & Environment.NewLine &
+                        "Sex : " & infos(6)
                     ResultatLabel.ForeColor = Color.Green
                 End If
                 ResultatLabel.ForeColor = Color.Green
@@ -284,5 +330,6 @@
         menu.Show()
         Me.Hide()
     End Sub
+
 
 End Class

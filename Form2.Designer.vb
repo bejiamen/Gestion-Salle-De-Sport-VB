@@ -42,6 +42,8 @@ Partial Class FormAbonnés
         BtnRechercher = New Button()
         ResultatLabel = New Label()
         DgvAbonnes = New DataGridView()
+        Txtsex = New TextBox()
+        Label7 = New Label()
         CType(DgvAbonnes, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
         ' 
@@ -168,7 +170,7 @@ Partial Class FormAbonnés
         BtnRetour.BackgroundImage = CType(resources.GetObject("BtnRetour.BackgroundImage"), Image)
         BtnRetour.BackgroundImageLayout = ImageLayout.Stretch
         BtnRetour.FlatStyle = FlatStyle.Flat
-        BtnRetour.Location = New Point(720, 403)
+        BtnRetour.Location = New Point(735, 504)
         BtnRetour.Name = "BtnRetour"
         BtnRetour.Size = New Size(68, 44)
         BtnRetour.TabIndex = 15
@@ -185,7 +187,7 @@ Partial Class FormAbonnés
         ' 
         ' ResultatLabel
         ' 
-        ResultatLabel.Location = New Point(12, 317)
+        ResultatLabel.Location = New Point(12, 434)
         ResultatLabel.Name = "ResultatLabel"
         ResultatLabel.Size = New Size(405, 130)
         ResultatLabel.TabIndex = 17
@@ -198,14 +200,31 @@ Partial Class FormAbonnés
         DgvAbonnes.Name = "DgvAbonnes"
         DgvAbonnes.ReadOnly = True
         DgvAbonnes.SelectionMode = DataGridViewSelectionMode.FullRowSelect
-        DgvAbonnes.Size = New Size(364, 186)
+        DgvAbonnes.Size = New Size(364, 276)
         DgvAbonnes.TabIndex = 18
+        ' 
+        ' Txtsex
+        ' 
+        Txtsex.Location = New Point(151, 320)
+        Txtsex.Name = "Txtsex"
+        Txtsex.Size = New Size(243, 23)
+        Txtsex.TabIndex = 19
+        ' 
+        ' Label7
+        ' 
+        Label7.Location = New Point(45, 320)
+        Label7.Name = "Label7"
+        Label7.Size = New Size(100, 23)
+        Label7.TabIndex = 20
+        Label7.Text = "Sex :"
         ' 
         ' FormAbonnés
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(1051, 597)
+        Controls.Add(Label7)
+        Controls.Add(Txtsex)
         Controls.Add(DgvAbonnes)
         Controls.Add(ResultatLabel)
         Controls.Add(BtnRechercher)
@@ -251,4 +270,6 @@ Partial Class FormAbonnés
     Friend WithEvents BtnRechercher As Button
     Friend WithEvents ResultatLabel As Label
     Friend WithEvents DgvAbonnes As DataGridView
+    Friend WithEvents Txtsex As TextBox
+    Friend WithEvents Label7 As Label
 End Class
