@@ -313,7 +313,7 @@
             Else
                 ' ⚠️ Plusieurs trouvés → demander CIN ou Email
                 ResultatLabel.Text = "⚠️ Plusieurs abonnés portent ce nom. Veuillez préciser le CIN ou l'Email."
-                ResultatLabel.ForeColor = Color.Orange
+                ResultatLabel.ForeColor = Color.Red
             End If
 
         Else

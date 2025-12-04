@@ -195,6 +195,7 @@ Partial Class FormAbonnés
         ' DgvAbonnes
         ' 
         DgvAbonnes.BackgroundColor = SystemColors.ButtonFace
+        DgvAbonnes.ClipboardCopyMode = DataGridViewClipboardCopyMode.Disable
         DgvAbonnes.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
         DgvAbonnes.Location = New Point(439, 211)
         DgvAbonnes.Name = "DgvAbonnes"
