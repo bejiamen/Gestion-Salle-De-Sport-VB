@@ -29,10 +29,11 @@ Partial Class Form_activité_sportif
         Btnccollectifs = New Button()
         Btncardio = New Button()
         Btncfemme = New Button()
-        Btnmma = New Button()
+        BtnMMA = New Button()
         Btnstretching = New Button()
         Btnyoga = New Button()
         Btncrossfit = New Button()
+        Label1 = New Label()
         CType(DataGridView1, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
         ' 
@@ -44,11 +45,12 @@ Partial Class Form_activité_sportif
         DataGridView1.AllowUserToResizeRows = False
         DataGridView1.BackgroundColor = SystemColors.ButtonHighlight
         DataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        DataGridView1.Location = New Point(2, 12)
+        DataGridView1.Location = New Point(3, 12)
+        DataGridView1.MultiSelect = False
         DataGridView1.Name = "DataGridView1"
         DataGridView1.ReadOnly = True
         DataGridView1.SelectionMode = DataGridViewSelectionMode.CellSelect
-        DataGridView1.Size = New Size(797, 244)
+        DataGridView1.Size = New Size(794, 244)
         DataGridView1.TabIndex = 1
         ' 
         ' BtnRetour
@@ -56,7 +58,7 @@ Partial Class Form_activité_sportif
         BtnRetour.BackgroundImage = CType(resources.GetObject("BtnRetour.BackgroundImage"), Image)
         BtnRetour.BackgroundImageLayout = ImageLayout.Stretch
         BtnRetour.FlatStyle = FlatStyle.Flat
-        BtnRetour.Location = New Point(697, 371)
+        BtnRetour.Location = New Point(696, 394)
         BtnRetour.Name = "BtnRetour"
         BtnRetour.Size = New Size(68, 44)
         BtnRetour.TabIndex = 16
@@ -98,14 +100,14 @@ Partial Class Form_activité_sportif
         Btncfemme.Text = "Cour Dance" & vbCrLf & "(femme unique)"
         Btncfemme.UseVisualStyleBackColor = True
         ' 
-        ' Btnmma
+        ' BtnMMA
         ' 
-        Btnmma.Location = New Point(487, 285)
-        Btnmma.Name = "Btnmma"
-        Btnmma.Size = New Size(119, 56)
-        Btnmma.TabIndex = 21
-        Btnmma.Text = "Cour MMA"
-        Btnmma.UseVisualStyleBackColor = True
+        BtnMMA.Location = New Point(487, 285)
+        BtnMMA.Name = "BtnMMA"
+        BtnMMA.Size = New Size(119, 56)
+        BtnMMA.TabIndex = 21
+        BtnMMA.Text = "Cour MMA"
+        BtnMMA.UseVisualStyleBackColor = True
         ' 
         ' Btnstretching
         ' 
@@ -134,15 +136,26 @@ Partial Class Form_activité_sportif
         Btncrossfit.Text = "Cour Cross fit"
         Btncrossfit.UseVisualStyleBackColor = True
         ' 
+        ' Label1
+        ' 
+        Label1.BackColor = Color.FromArgb(CByte(255), CByte(128), CByte(128))
+        Label1.ForeColor = Color.Maroon
+        Label1.Location = New Point(612, 272)
+        Label1.Name = "Label1"
+        Label1.Size = New Size(185, 82)
+        Label1.TabIndex = 25
+        Label1.Text = "Rq: les ""OPEN MAT"" ça veut dire que la salle est ouverte à tous " & vbCrLf & "mais pour les jours au cours de  la semaine elle est ouverte seulement pour les abonnés" & vbCrLf & "."
+        ' 
         ' Form_activité_sportif
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(800, 450)
+        Controls.Add(Label1)
         Controls.Add(Btncrossfit)
         Controls.Add(Btnyoga)
         Controls.Add(Btnstretching)
-        Controls.Add(Btnmma)
+        Controls.Add(BtnMMA)
         Controls.Add(Btncfemme)
         Controls.Add(Btncardio)
         Controls.Add(Btnccollectifs)
@@ -161,8 +174,9 @@ Partial Class Form_activité_sportif
     Friend WithEvents Btnccollectifs As Button
     Friend WithEvents Btncardio As Button
     Friend WithEvents Btncfemme As Button
-    Friend WithEvents Btnmma As Button
+    Friend WithEvents BtnMMA As Button
     Friend WithEvents Btnstretching As Button
     Friend WithEvents Btnyoga As Button
     Friend WithEvents Btncrossfit As Button
+    Friend WithEvents Label1 As Label
 End Class
