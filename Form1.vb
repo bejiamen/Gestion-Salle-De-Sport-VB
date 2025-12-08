@@ -10,7 +10,7 @@ Public Class acceuil
 
     ' BtnPersonnel → Gestion du Personnel
     Private Sub BtnPersonnel_Click(sender As Object, e As EventArgs) Handles BtnPersonnel.Click
-        Dim f As New Form3()
+        Dim f As New GestionMembres()
         f.Show()
         Me.Hide()
     End Sub
