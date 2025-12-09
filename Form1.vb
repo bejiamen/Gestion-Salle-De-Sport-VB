@@ -41,5 +41,7 @@ Public Class acceuil
         Application.Exit()
     End Sub
 
+    Private Sub acceuil_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
+    End Sub
 End Class

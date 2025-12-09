@@ -3,6 +3,7 @@ Imports System.IO
 Imports System.Text.RegularExpressions
 
 Public Class GestionMembres
+
     ' Classe représentant un membre
     Public Class Membre
         Public Property Nom As String
@@ -18,6 +19,9 @@ Public Class GestionMembres
 
     ' Chargement initial
     Private Sub GestionMembres_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        If Not System.IO.File.Exists("personnel.txt") Then
+            System.IO.File.Create("personnel.txt").Close()
+        End If
         ' Charger les rôles dans ComboBox
         ComboBoxRole.Items.AddRange(New String() {"Manager", "Coach", "Nutritionniste", "Réceptionniste", "Technicien"})
 
