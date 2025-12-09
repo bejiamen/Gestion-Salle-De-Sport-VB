@@ -22,6 +22,7 @@ Partial Class GestionMembres
     'Ne la modifiez pas à l'aide de l'éditeur de code.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
+        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(GestionMembres))
         Label1 = New Label()
         CheckBoxAjout = New CheckBox()
         Label2 = New Label()
@@ -35,18 +36,19 @@ Partial Class GestionMembres
         BtnRechercher = New Button()
         DataGridView1 = New DataGridView()
         GroupBoxAjout = New GroupBox()
-        TxtNom = New TextBox()
-        Label6 = New Label()
-        TxtPrenom = New TextBox()
-        Label7 = New Label()
-        TxtCIN = New TextBox()
-        Label8 = New Label()
+        BtnAjouter = New Button()
+        ComboBoxRole = New ComboBox()
+        DateTimePicker1 = New DateTimePicker()
+        Label10 = New Label()
         TxtEmail = New TextBox()
         Label9 = New Label()
-        Label10 = New Label()
-        DateTimePicker1 = New DateTimePicker()
-        ComboBoxRole = New ComboBox()
-        BtnAjouter = New Button()
+        TxtCIN = New TextBox()
+        Label8 = New Label()
+        TxtPrenom = New TextBox()
+        Label7 = New Label()
+        TxtNom = New TextBox()
+        Label6 = New Label()
+        BtnRetour = New Button()
         CType(DataGridView1, ComponentModel.ISupportInitialize).BeginInit()
         GroupBoxAjout.SuspendLayout()
         SuspendLayout()
@@ -171,50 +173,38 @@ Partial Class GestionMembres
         GroupBoxAjout.TabStop = False
         GroupBoxAjout.Text = "Ajouter un nouveau membre"
         ' 
-        ' TxtNom
+        ' BtnAjouter
         ' 
-        TxtNom.Location = New Point(130, 35)
-        TxtNom.Name = "TxtNom"
-        TxtNom.Size = New Size(192, 23)
-        TxtNom.TabIndex = 7
+        BtnAjouter.Location = New Point(734, 95)
+        BtnAjouter.Name = "BtnAjouter"
+        BtnAjouter.Size = New Size(133, 39)
+        BtnAjouter.TabIndex = 13
+        BtnAjouter.Text = "Ajouter"
+        BtnAjouter.UseVisualStyleBackColor = True
         ' 
-        ' Label6
+        ' ComboBoxRole
         ' 
-        Label6.Location = New Point(21, 34)
-        Label6.Name = "Label6"
-        Label6.Size = New Size(90, 24)
-        Label6.TabIndex = 6
-        Label6.Text = "NOM"
+        ComboBoxRole.FormattingEnabled = True
+        ComboBoxRole.Location = New Point(442, 142)
+        ComboBoxRole.Name = "ComboBoxRole"
+        ComboBoxRole.Size = New Size(121, 23)
+        ComboBoxRole.TabIndex = 16
         ' 
-        ' TxtPrenom
+        ' DateTimePicker1
         ' 
-        TxtPrenom.Location = New Point(130, 73)
-        TxtPrenom.Name = "TxtPrenom"
-        TxtPrenom.Size = New Size(192, 23)
-        TxtPrenom.TabIndex = 9
+        DateTimePicker1.Location = New Point(416, 77)
+        DateTimePicker1.Name = "DateTimePicker1"
+        DateTimePicker1.Size = New Size(200, 23)
+        DateTimePicker1.TabIndex = 15
+        DateTimePicker1.Value = New Date(2025, 12, 9, 0, 0, 0, 0)
         ' 
-        ' Label7
+        ' Label10
         ' 
-        Label7.Location = New Point(21, 76)
-        Label7.Name = "Label7"
-        Label7.Size = New Size(90, 24)
-        Label7.TabIndex = 8
-        Label7.Text = "PRENOM"
-        ' 
-        ' TxtCIN
-        ' 
-        TxtCIN.Location = New Point(130, 128)
-        TxtCIN.Name = "TxtCIN"
-        TxtCIN.Size = New Size(192, 23)
-        TxtCIN.TabIndex = 11
-        ' 
-        ' Label8
-        ' 
-        Label8.Location = New Point(22, 127)
-        Label8.Name = "Label8"
-        Label8.Size = New Size(90, 24)
-        Label8.TabIndex = 10
-        Label8.Text = "CIN"
+        Label10.Location = New Point(442, 38)
+        Label10.Name = "Label10"
+        Label10.Size = New Size(121, 20)
+        Label10.TabIndex = 14
+        Label10.Text = "DATE NAISSANCE  :"
         ' 
         ' TxtEmail
         ' 
@@ -231,44 +221,68 @@ Partial Class GestionMembres
         Label9.TabIndex = 12
         Label9.Text = "EMAIL"
         ' 
-        ' Label10
+        ' TxtCIN
         ' 
-        Label10.Location = New Point(442, 38)
-        Label10.Name = "Label10"
-        Label10.Size = New Size(121, 20)
-        Label10.TabIndex = 14
-        Label10.Text = "DATE NAISSANCE  :"
+        TxtCIN.Location = New Point(130, 128)
+        TxtCIN.Name = "TxtCIN"
+        TxtCIN.Size = New Size(192, 23)
+        TxtCIN.TabIndex = 11
         ' 
-        ' DateTimePicker1
+        ' Label8
         ' 
-        DateTimePicker1.Location = New Point(416, 77)
-        DateTimePicker1.Name = "DateTimePicker1"
-        DateTimePicker1.Size = New Size(200, 23)
-        DateTimePicker1.TabIndex = 15
-        DateTimePicker1.Value = New Date(2025, 12, 9, 0, 0, 0, 0)
+        Label8.Location = New Point(22, 127)
+        Label8.Name = "Label8"
+        Label8.Size = New Size(90, 24)
+        Label8.TabIndex = 10
+        Label8.Text = "CIN"
         ' 
-        ' ComboBoxRole
+        ' TxtPrenom
         ' 
-        ComboBoxRole.FormattingEnabled = True
-        ComboBoxRole.Location = New Point(442, 142)
-        ComboBoxRole.Name = "ComboBoxRole"
-        ComboBoxRole.Size = New Size(121, 23)
-        ComboBoxRole.TabIndex = 16
+        TxtPrenom.Location = New Point(130, 73)
+        TxtPrenom.Name = "TxtPrenom"
+        TxtPrenom.Size = New Size(192, 23)
+        TxtPrenom.TabIndex = 9
         ' 
-        ' BtnAjouter
+        ' Label7
         ' 
-        BtnAjouter.Location = New Point(734, 95)
-        BtnAjouter.Name = "BtnAjouter"
-        BtnAjouter.Size = New Size(133, 39)
-        BtnAjouter.TabIndex = 13
-        BtnAjouter.Text = "Ajouter"
-        BtnAjouter.UseVisualStyleBackColor = True
+        Label7.Location = New Point(21, 76)
+        Label7.Name = "Label7"
+        Label7.Size = New Size(90, 24)
+        Label7.TabIndex = 8
+        Label7.Text = "PRENOM"
+        ' 
+        ' TxtNom
+        ' 
+        TxtNom.Location = New Point(130, 35)
+        TxtNom.Name = "TxtNom"
+        TxtNom.Size = New Size(192, 23)
+        TxtNom.TabIndex = 7
+        ' 
+        ' Label6
+        ' 
+        Label6.Location = New Point(21, 34)
+        Label6.Name = "Label6"
+        Label6.Size = New Size(90, 24)
+        Label6.TabIndex = 6
+        Label6.Text = "NOM"
+        ' 
+        ' BtnRetour
+        ' 
+        BtnRetour.BackgroundImage = CType(resources.GetObject("BtnRetour.BackgroundImage"), Image)
+        BtnRetour.BackgroundImageLayout = ImageLayout.Stretch
+        BtnRetour.FlatStyle = FlatStyle.Flat
+        BtnRetour.Location = New Point(1099, 498)
+        BtnRetour.Name = "BtnRetour"
+        BtnRetour.Size = New Size(68, 44)
+        BtnRetour.TabIndex = 16
+        BtnRetour.UseVisualStyleBackColor = True
         ' 
         ' GestionMembres
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(1179, 644)
+        Controls.Add(BtnRetour)
         Controls.Add(GroupBoxAjout)
         Controls.Add(DataGridView1)
         Controls.Add(BtnRechercher)
@@ -316,4 +330,5 @@ Partial Class GestionMembres
     Friend WithEvents Label6 As Label
     Friend WithEvents BtnAjouter As Button
     Friend WithEvents ComboBoxRole As ComboBox
+    Friend WithEvents BtnRetour As Button
 End Class

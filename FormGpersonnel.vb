@@ -15,7 +15,9 @@ Public Class GestionMembres
     End Class
 
     Dim membres As New List(Of Membre)
-    Dim cheminFichier As String = "C:\Users\Bejia\projet-peven-amamou-et-beji\bin\Debug\net8.0-windows8.0\personnels.txt"
+    Dim cheminFichier As String = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), "personnel.txt")
+
+
 
     ' Chargement initial
     Private Sub GestionMembres_Load(sender As Object, e As EventArgs) Handles MyBase.Load
@@ -140,6 +142,7 @@ Public Class GestionMembres
 
     ' Sauvegarde dans fichier
     Private Sub SauvegarderFichier()
+
         Using sw As New StreamWriter(cheminFichier, False)
             For Each m In membres
                 sw.WriteLine($"{m.Nom};{m.Prenom};{m.DateNaissance.ToShortDateString()};{m.CIN};{m.Email};{m.Role}")
@@ -190,4 +193,11 @@ Public Class GestionMembres
     Private Sub CheckBoxAjout_CheckedChanged(sender As Object, e As EventArgs) Handles CheckBoxAjout.CheckedChanged
         GroupBoxAjout.Visible = CheckBoxAjout.Checked
     End Sub
+    ' ✅ Bouton Retour
+    Private Sub BtnRetour_Click(sender As Object, e As EventArgs) Handles BtnRetour.Click
+        Dim menu As New acceuil()
+        menu.Show()
+        Me.Hide()
+    End Sub
+
 End Class
