@@ -22,6 +22,7 @@ Partial Class Formpaiement
     'Ne la modifiez pas à l'aide de l'éditeur de code.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
+        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Formpaiement))
         Label1 = New Label()
         txtCIN = New TextBox()
         chkDanse = New CheckBox()
@@ -39,6 +40,30 @@ Partial Class Formpaiement
         lblDateFin = New Label()
         Label2 = New Label()
         lblTotal = New Label()
+        Panel1 = New Panel()
+        Label11 = New Label()
+        Label25 = New Label()
+        Label24 = New Label()
+        Label23 = New Label()
+        Label22 = New Label()
+        Label21 = New Label()
+        Label20 = New Label()
+        Label19 = New Label()
+        Label18 = New Label()
+        Label17 = New Label()
+        Label16 = New Label()
+        Label15 = New Label()
+        Label14 = New Label()
+        Label13 = New Label()
+        Label12 = New Label()
+        Danse = New Label()
+        Label10 = New Label()
+        Label9 = New Label()
+        Label8 = New Label()
+        Label7 = New Label()
+        Label6 = New Label()
+        BtnRetour = New Button()
+        Panel1.SuspendLayout()
         SuspendLayout()
         ' 
         ' Label1
@@ -132,7 +157,7 @@ Partial Class Formpaiement
         ' 
         ' btnValider
         ' 
-        btnValider.Location = New Point(254, 579)
+        btnValider.Location = New Point(259, 547)
         btnValider.Name = "btnValider"
         btnValider.Size = New Size(75, 23)
         btnValider.TabIndex = 9
@@ -142,7 +167,7 @@ Partial Class Formpaiement
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(468, 296)
+        Label3.Location = New Point(395, 344)
         Label3.Name = "Label3"
         Label3.Size = New Size(69, 15)
         Label3.TabIndex = 11
@@ -151,7 +176,7 @@ Partial Class Formpaiement
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.Location = New Point(468, 349)
+        Label4.Location = New Point(395, 443)
         Label4.Name = "Label4"
         Label4.Size = New Size(53, 15)
         Label4.TabIndex = 12
@@ -168,7 +193,7 @@ Partial Class Formpaiement
         ' lblDateDebut
         ' 
         lblDateDebut.BorderStyle = BorderStyle.Fixed3D
-        lblDateDebut.Location = New Point(585, 296)
+        lblDateDebut.Location = New Point(515, 343)
         lblDateDebut.Name = "lblDateDebut"
         lblDateDebut.Size = New Size(214, 23)
         lblDateDebut.TabIndex = 14
@@ -176,7 +201,7 @@ Partial Class Formpaiement
         ' lblDateFin
         ' 
         lblDateFin.BorderStyle = BorderStyle.Fixed3D
-        lblDateFin.Location = New Point(585, 348)
+        lblDateFin.Location = New Point(515, 429)
         lblDateFin.Name = "lblDateFin"
         lblDateFin.Size = New Size(214, 29)
         lblDateFin.TabIndex = 15
@@ -184,7 +209,7 @@ Partial Class Formpaiement
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(153, 539)
+        Label2.Location = New Point(395, 253)
         Label2.Name = "Label2"
         Label2.Size = New Size(39, 15)
         Label2.TabIndex = 16
@@ -193,16 +218,245 @@ Partial Class Formpaiement
         ' lblTotal
         ' 
         lblTotal.BorderStyle = BorderStyle.Fixed3D
-        lblTotal.Location = New Point(234, 533)
+        lblTotal.Location = New Point(515, 252)
         lblTotal.Name = "lblTotal"
         lblTotal.Size = New Size(147, 31)
         lblTotal.TabIndex = 17
+        ' 
+        ' Panel1
+        ' 
+        Panel1.BorderStyle = BorderStyle.Fixed3D
+        Panel1.Controls.Add(Label11)
+        Panel1.Controls.Add(Label25)
+        Panel1.Controls.Add(Label24)
+        Panel1.Controls.Add(Label23)
+        Panel1.Controls.Add(Label22)
+        Panel1.Controls.Add(Label21)
+        Panel1.Controls.Add(Label20)
+        Panel1.Controls.Add(Label19)
+        Panel1.Controls.Add(Label18)
+        Panel1.Controls.Add(Label17)
+        Panel1.Controls.Add(Label16)
+        Panel1.Controls.Add(Label15)
+        Panel1.Controls.Add(Label14)
+        Panel1.Controls.Add(Label13)
+        Panel1.Controls.Add(Label12)
+        Panel1.Controls.Add(Danse)
+        Panel1.Controls.Add(Label10)
+        Panel1.Controls.Add(Label9)
+        Panel1.Controls.Add(Label8)
+        Panel1.Controls.Add(Label7)
+        Panel1.Controls.Add(Label6)
+        Panel1.Location = New Point(803, 73)
+        Panel1.Name = "Panel1"
+        Panel1.Size = New Size(305, 448)
+        Panel1.TabIndex = 18
+        ' 
+        ' Label11
+        ' 
+        Label11.AutoSize = True
+        Label11.Location = New Point(175, 167)
+        Label11.Name = "Label11"
+        Label11.Size = New Size(42, 15)
+        Label11.TabIndex = 20
+        Label11.Text = "420 DT"
+        ' 
+        ' Label25
+        ' 
+        Label25.AutoSize = True
+        Label25.Location = New Point(241, 217)
+        Label25.Name = "Label25"
+        Label25.Size = New Size(42, 15)
+        Label25.TabIndex = 19
+        Label25.Text = "850 DT"
+        ' 
+        ' Label24
+        ' 
+        Label24.AutoSize = True
+        Label24.Location = New Point(107, 268)
+        Label24.Name = "Label24"
+        Label24.Size = New Size(42, 15)
+        Label24.TabIndex = 18
+        Label24.Text = "550 DT"
+        ' 
+        ' Label23
+        ' 
+        Label23.AutoSize = True
+        Label23.Location = New Point(175, 268)
+        Label23.Name = "Label23"
+        Label23.Size = New Size(48, 15)
+        Label23.TabIndex = 17
+        Label23.Text = "1500 DT"
+        ' 
+        ' Label22
+        ' 
+        Label22.AutoSize = True
+        Label22.Location = New Point(241, 269)
+        Label22.Name = "Label22"
+        Label22.Size = New Size(48, 15)
+        Label22.TabIndex = 16
+        Label22.Text = "1300 DT"
+        ' 
+        ' Label21
+        ' 
+        Label21.AutoSize = True
+        Label21.Location = New Point(107, 116)
+        Label21.Name = "Label21"
+        Label21.Size = New Size(36, 15)
+        Label21.TabIndex = 15
+        Label21.Text = "60 DT"
+        ' 
+        ' Label20
+        ' 
+        Label20.AutoSize = True
+        Label20.Location = New Point(175, 116)
+        Label20.Name = "Label20"
+        Label20.Size = New Size(42, 15)
+        Label20.TabIndex = 14
+        Label20.Text = "150 DT"
+        ' 
+        ' Label19
+        ' 
+        Label19.AutoSize = True
+        Label19.Location = New Point(241, 116)
+        Label19.Name = "Label19"
+        Label19.Size = New Size(42, 15)
+        Label19.TabIndex = 13
+        Label19.Text = "180 DT"
+        ' 
+        ' Label18
+        ' 
+        Label18.AutoSize = True
+        Label18.Location = New Point(107, 167)
+        Label18.Name = "Label18"
+        Label18.Size = New Size(42, 15)
+        Label18.TabIndex = 12
+        Label18.Text = "150 DT"
+        ' 
+        ' Label17
+        ' 
+        Label17.AutoSize = True
+        Label17.Location = New Point(175, 167)
+        Label17.Name = "Label17"
+        Label17.Size = New Size(0, 15)
+        Label17.TabIndex = 11
+        ' 
+        ' Label16
+        ' 
+        Label16.AutoSize = True
+        Label16.Location = New Point(241, 167)
+        Label16.Name = "Label16"
+        Label16.Size = New Size(42, 15)
+        Label16.TabIndex = 10
+        Label16.Text = "500 DT"
+        ' 
+        ' Label15
+        ' 
+        Label15.AutoSize = True
+        Label15.Location = New Point(175, 217)
+        Label15.Name = "Label15"
+        Label15.Size = New Size(42, 15)
+        Label15.TabIndex = 9
+        Label15.Text = "800 DT"
+        ' 
+        ' Label14
+        ' 
+        Label14.AutoSize = True
+        Label14.Location = New Point(107, 217)
+        Label14.Name = "Label14"
+        Label14.Size = New Size(42, 15)
+        Label14.TabIndex = 8
+        Label14.Text = "280 DT"
+        ' 
+        ' Label13
+        ' 
+        Label13.AutoSize = True
+        Label13.Location = New Point(231, 77)
+        Label13.Name = "Label13"
+        Label13.Size = New Size(72, 15)
+        Label13.TabIndex = 7
+        Label13.Text = "Combo de 3"
+        ' 
+        ' Label12
+        ' 
+        Label12.AutoSize = True
+        Label12.Location = New Point(158, 77)
+        Label12.Name = "Label12"
+        Label12.Size = New Size(72, 15)
+        Label12.TabIndex = 6
+        Label12.Text = "Combo de 2"
+        ' 
+        ' Danse
+        ' 
+        Danse.AutoSize = True
+        Danse.Location = New Point(107, 77)
+        Danse.Name = "Danse"
+        Danse.Size = New Size(39, 15)
+        Danse.TabIndex = 5
+        Danse.Text = "Danse"
+        ' 
+        ' Label10
+        ' 
+        Label10.AutoSize = True
+        Label10.Location = New Point(29, 269)
+        Label10.Name = "Label10"
+        Label10.Size = New Size(39, 15)
+        Label10.TabIndex = 4
+        Label10.Text = "1 AN :"
+        ' 
+        ' Label9
+        ' 
+        Label9.AutoSize = True
+        Label9.Location = New Point(29, 217)
+        Label9.Name = "Label9"
+        Label9.Size = New Size(51, 15)
+        Label9.TabIndex = 3
+        Label9.Text = "6 MOIS :"
+        ' 
+        ' Label8
+        ' 
+        Label8.AutoSize = True
+        Label8.Location = New Point(29, 167)
+        Label8.Name = "Label8"
+        Label8.Size = New Size(51, 15)
+        Label8.TabIndex = 2
+        Label8.Text = "3 MOIS :"
+        ' 
+        ' Label7
+        ' 
+        Label7.AutoSize = True
+        Label7.Location = New Point(29, 116)
+        Label7.Name = "Label7"
+        Label7.Size = New Size(51, 15)
+        Label7.TabIndex = 1
+        Label7.Text = "1 MOIS :"
+        ' 
+        ' Label6
+        ' 
+        Label6.AutoSize = True
+        Label6.Location = New Point(113, 20)
+        Label6.Name = "Label6"
+        Label6.Size = New Size(64, 15)
+        Label6.TabIndex = 0
+        Label6.Text = "NOS TARIF"
+        ' 
+        ' BtnRetour
+        ' 
+        BtnRetour.Image = CType(resources.GetObject("BtnRetour.Image"), Image)
+        BtnRetour.Location = New Point(941, 547)
+        BtnRetour.Name = "BtnRetour"
+        BtnRetour.Size = New Size(136, 66)
+        BtnRetour.TabIndex = 19
+        BtnRetour.Text = "Button1"
+        BtnRetour.UseVisualStyleBackColor = True
         ' 
         ' Formpaiement
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(1190, 635)
+        Controls.Add(BtnRetour)
+        Controls.Add(Panel1)
         Controls.Add(lblTotal)
         Controls.Add(Label2)
         Controls.Add(lblDateFin)
@@ -222,6 +476,8 @@ Partial Class Formpaiement
         Controls.Add(Label1)
         Name = "Formpaiement"
         Text = "Formpaiement"
+        Panel1.ResumeLayout(False)
+        Panel1.PerformLayout()
         ResumeLayout(False)
         PerformLayout()
     End Sub
@@ -243,4 +499,27 @@ Partial Class Formpaiement
     Friend WithEvents lblDateFin As Label
     Friend WithEvents Label2 As Label
     Friend WithEvents lblTotal As Label
+    Friend WithEvents Panel1 As Panel
+    Friend WithEvents Label10 As Label
+    Friend WithEvents Label9 As Label
+    Friend WithEvents Label8 As Label
+    Friend WithEvents Label7 As Label
+    Friend WithEvents Label6 As Label
+    Friend WithEvents Danse As Label
+    Friend WithEvents Label25 As Label
+    Friend WithEvents Label24 As Label
+    Friend WithEvents Label23 As Label
+    Friend WithEvents Label22 As Label
+    Friend WithEvents Label21 As Label
+    Friend WithEvents Label20 As Label
+    Friend WithEvents Label19 As Label
+    Friend WithEvents Label18 As Label
+    Friend WithEvents Label17 As Label
+    Friend WithEvents Label16 As Label
+    Friend WithEvents Label15 As Label
+    Friend WithEvents Label14 As Label
+    Friend WithEvents Label13 As Label
+    Friend WithEvents Label12 As Label
+    Friend WithEvents Label11 As Label
+    Friend WithEvents BtnRetour As Button
 End Class

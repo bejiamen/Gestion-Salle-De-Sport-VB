@@ -48,6 +48,7 @@ Partial Class GestionMembres
         Label7 = New Label()
         TxtNom = New TextBox()
         Label6 = New Label()
+        BtnRetour = New Button()
         CType(DataGridView1, ComponentModel.ISupportInitialize).BeginInit()
         GroupBoxAjout.SuspendLayout()
         SuspendLayout()
@@ -146,7 +147,7 @@ Partial Class GestionMembres
         ' DataGridView1
         ' 
         DataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        DataGridView1.Location = New Point(51, 207)
+        DataGridView1.Location = New Point(24, 212)
         DataGridView1.Name = "DataGridView1"
         DataGridView1.Size = New Size(1062, 208)
         DataGridView1.TabIndex = 11
@@ -165,9 +166,9 @@ Partial Class GestionMembres
         GroupBoxAjout.Controls.Add(Label7)
         GroupBoxAjout.Controls.Add(TxtNom)
         GroupBoxAjout.Controls.Add(Label6)
-        GroupBoxAjout.Location = New Point(95, 437)
+        GroupBoxAjout.Location = New Point(24, 426)
         GroupBoxAjout.Name = "GroupBoxAjout"
-        GroupBoxAjout.Size = New Size(987, 208)
+        GroupBoxAjout.Size = New Size(987, 206)
         GroupBoxAjout.TabIndex = 12
         GroupBoxAjout.TabStop = False
         GroupBoxAjout.Text = "Ajouter un nouveau membre"
@@ -264,6 +265,16 @@ Partial Class GestionMembres
         Label6.Size = New Size(90, 24)
         Label6.TabIndex = 6
         Label6.Text = "NOM"
+        ' 
+        ' BtnRetour
+        ' 
+        BtnRetour.Image = CType(resources.GetObject("BtnRetour.Image"), Image)
+        BtnRetour.Location = New Point(1031, 553)
+        BtnRetour.Name = "BtnRetour"
+        BtnRetour.Size = New Size(136, 66)
+        BtnRetour.TabIndex = 20
+        BtnRetour.Text = "Button1"
+        BtnRetour.UseVisualStyleBackColor = True
         ' 
         ' GestionMembres
         ' 

@@ -322,5 +322,12 @@
         End If
     End Sub
 
+    ' ✅ Bouton Retour
+    Private Sub BtnRetour_Click(sender As Object, e As EventArgs) Handles BtnRetour.Click
+        Dim menu As New acceuil()
+        menu.Show()
+        Me.Hide()
+    End Sub
+
 
 End Class

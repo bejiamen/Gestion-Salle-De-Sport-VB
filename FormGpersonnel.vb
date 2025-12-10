@@ -54,7 +54,7 @@ Public Class GestionMembres
     ' Modifier un membre
     Private Sub BtnModifier_Click(sender As Object, e As EventArgs) Handles BtnModifier.Click
         If DataGridView1.CurrentRow IsNot Nothing Then
-            Dim index As Integer = DataGridView1.CurrentRow.Index
+            Dim index = DataGridView1.CurrentRow.Index
             If Not ChampsValides(True, index) Then Exit Sub
 
             membres(index).Nom = TxtNom.Text
@@ -62,10 +62,10 @@ Public Class GestionMembres
             membres(index).DateNaissance = DateTimePicker1.Value
             membres(index).CIN = TxtCIN.Text
             membres(index).Email = TxtEmail.Text
-            membres(index).Role = ComboBoxRole.SelectedItem.ToString()
+            membres(index).Role = ComboBoxRole.SelectedItem.ToString
 
-            SauvegarderFichier()
-            RafraichirListe()
+            SauvegarderFichier
+            RafraichirListe
         End If
     End Sub
 
@@ -190,5 +190,12 @@ Public Class GestionMembres
 
     Private Sub CheckBoxAjout_CheckedChanged(sender As Object, e As EventArgs) Handles CheckBoxAjout.CheckedChanged
         GroupBoxAjout.Visible = CheckBoxAjout.Checked
+    End Sub
+
+    ' ✅ Bouton Retour
+    Private Sub BtnRetour_Click(sender As Object, e As EventArgs) Handles BtnRetour.Click
+        Dim menu As New acceuil()
+        menu.Show()
+        Me.Hide()
     End Sub
 End Class

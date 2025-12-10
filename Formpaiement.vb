@@ -87,7 +87,12 @@ Public Class Formpaiement
         MessageBox.Show("Abonnement enregistré avec succès.")
     End Sub
 
-    Private Sub Formpaiement_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-
+    ' ✅ Bouton Retour
+    Private Sub BtnRetour_Click(sender As Object, e As EventArgs) Handles BtnRetour.Click
+        Dim menu As New acceuil()
+        menu.Show()
+        Me.Hide()
     End Sub
+
+
 End Class

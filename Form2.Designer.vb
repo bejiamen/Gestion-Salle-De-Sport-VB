@@ -22,6 +22,7 @@ Partial Class FormAbonnés
     'Ne la modifiez pas à l'aide de l'éditeur de code.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
+        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(FormAbonnés))
         BtnModifier = New Button()
         BtnAjouter = New Button()
         BtnSupprimer = New Button()
@@ -42,6 +43,7 @@ Partial Class FormAbonnés
         DgvAbonnes = New DataGridView()
         Txtsex = New TextBox()
         Label7 = New Label()
+        BtnRetour = New Button()
         CType(DgvAbonnes, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
         ' 
@@ -206,11 +208,22 @@ Partial Class FormAbonnés
         Label7.TabIndex = 20
         Label7.Text = "Sex :"
         ' 
+        ' BtnRetour
+        ' 
+        BtnRetour.Image = CType(resources.GetObject("BtnRetour.Image"), Image)
+        BtnRetour.Location = New Point(879, 498)
+        BtnRetour.Name = "BtnRetour"
+        BtnRetour.Size = New Size(136, 66)
+        BtnRetour.TabIndex = 21
+        BtnRetour.Text = "Button1"
+        BtnRetour.UseVisualStyleBackColor = True
+        ' 
         ' FormAbonnés
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(1051, 597)
+        Controls.Add(BtnRetour)
         Controls.Add(Label7)
         Controls.Add(Txtsex)
         Controls.Add(DgvAbonnes)
@@ -258,4 +271,5 @@ Partial Class FormAbonnés
     Friend WithEvents DgvAbonnes As DataGridView
     Friend WithEvents Txtsex As TextBox
     Friend WithEvents Label7 As Label
+    Friend WithEvents BtnRetour As Button
 End Class
