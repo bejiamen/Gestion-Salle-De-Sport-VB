@@ -250,10 +250,9 @@
 
     ' ✅ Bouton Retour
     Private Sub BtnRetour_Click(sender As Object, e As EventArgs) Handles BtnRetour.Click
-        Dim menu As New acceuil()
+        Dim menu As New acceuil
         menu.Show()
-        Me.Hide()
+        Hide()
     End Sub
-
 
 End Class

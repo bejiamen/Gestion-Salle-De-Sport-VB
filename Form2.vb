@@ -175,7 +175,7 @@
         DgvAbonnes.Rows.Add(TxtNom.Text, TxtPrenom.Text, TxtDateNaissance.Text, TxtCin.Text, TxtAdresse.Text, TxtTel.Text, Txtsex.Text)
 
         Dim ligne = String.Join(";", {TxtNom.Text, TxtPrenom.Text, TxtDateNaissance.Text, TxtCin.Text, TxtAdresse.Text, TxtTel.Text, Txtsex.Text})
-        System.IO.File.AppendAllText("abonnes.txt", ligne & Environment.NewLine)
+        IO.File.AppendAllText("abonnes.txt", ligne & Environment.NewLine)
 
         ResultatLabel.Text = "Abonné ajouté avec succès."
         ResultatLabel.ForeColor = Color.Green

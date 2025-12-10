@@ -24,7 +24,6 @@ Partial Class Form_activité_sportif
     Private Sub InitializeComponent()
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Form_activité_sportif))
         DataGridView1 = New DataGridView()
-        BtnRetour = New Button()
         Btnrenforcement = New Button()
         Btnccollectifs = New Button()
         Btncardio = New Button()
@@ -34,6 +33,7 @@ Partial Class Form_activité_sportif
         Btnyoga = New Button()
         Btncrossfit = New Button()
         Label1 = New Label()
+        BtnRetour = New Button()
         CType(DataGridView1, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
         ' 
@@ -52,17 +52,6 @@ Partial Class Form_activité_sportif
         DataGridView1.SelectionMode = DataGridViewSelectionMode.CellSelect
         DataGridView1.Size = New Size(794, 244)
         DataGridView1.TabIndex = 1
-        ' 
-        ' BtnRetour
-        ' 
-        BtnRetour.BackgroundImage = CType(resources.GetObject("BtnRetour.BackgroundImage"), Image)
-        BtnRetour.BackgroundImageLayout = ImageLayout.Stretch
-        BtnRetour.FlatStyle = FlatStyle.Flat
-        BtnRetour.Location = New Point(696, 394)
-        BtnRetour.Name = "BtnRetour"
-        BtnRetour.Size = New Size(68, 44)
-        BtnRetour.TabIndex = 16
-        BtnRetour.UseVisualStyleBackColor = True
         ' 
         ' Btnrenforcement
         ' 
@@ -146,11 +135,22 @@ Partial Class Form_activité_sportif
         Label1.TabIndex = 25
         Label1.Text = "Rq: les ""OPEN MAT"" ça veut dire que la salle est ouverte à tous " & vbCrLf & "mais pour les jours au cours de  la semaine elle est ouverte seulement pour les abonnés" & vbCrLf & "."
         ' 
+        ' BtnRetour
+        ' 
+        BtnRetour.Image = CType(resources.GetObject("BtnRetour.Image"), Image)
+        BtnRetour.Location = New Point(635, 366)
+        BtnRetour.Name = "BtnRetour"
+        BtnRetour.Size = New Size(135, 66)
+        BtnRetour.TabIndex = 26
+        BtnRetour.Text = "Button1"
+        BtnRetour.UseVisualStyleBackColor = True
+        ' 
         ' Form_activité_sportif
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(800, 450)
+        Controls.Add(BtnRetour)
         Controls.Add(Label1)
         Controls.Add(Btncrossfit)
         Controls.Add(Btnyoga)
@@ -160,7 +160,6 @@ Partial Class Form_activité_sportif
         Controls.Add(Btncardio)
         Controls.Add(Btnccollectifs)
         Controls.Add(Btnrenforcement)
-        Controls.Add(BtnRetour)
         Controls.Add(DataGridView1)
         Name = "Form_activité_sportif"
         Text = "Form4"
@@ -169,7 +168,6 @@ Partial Class Form_activité_sportif
     End Sub
 
     Friend WithEvents DataGridView1 As DataGridView
-    Friend WithEvents BtnRetour As Button
     Friend WithEvents Btnrenforcement As Button
     Friend WithEvents Btnccollectifs As Button
     Friend WithEvents Btncardio As Button
@@ -179,4 +177,5 @@ Partial Class Form_activité_sportif
     Friend WithEvents Btnyoga As Button
     Friend WithEvents Btncrossfit As Button
     Friend WithEvents Label1 As Label
+    Friend WithEvents BtnRetour As Button
 End Class
