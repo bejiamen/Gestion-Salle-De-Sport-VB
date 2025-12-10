@@ -31,9 +31,9 @@ Public Class acceuil
 
     ' BtnPaiements → Abonnements & Paiements
     Private Sub BtnPaiements_Click(sender As Object, e As EventArgs) Handles BtnPaiements.Click
-        'Dim f As New Form6()
-        'f.Show()
-        'Me.Hide()
+        Dim f As New Formpaiement()
+        f.Show()
+        Me.Hide()
     End Sub
 
     ' BtnQuitter → Quitter l'application proprement

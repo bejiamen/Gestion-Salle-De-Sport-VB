@@ -63,6 +63,16 @@ Namespace My.Resources
         '''<summary>
         '''  Recherche une ressource localisée de type System.Drawing.Bitmap.
         '''</summary>
+        Friend ReadOnly Property _360_F_33162456_ACWbDaLROv5w9505bsmSxm7jO0KQmxQm() As System.Drawing.Bitmap
+            Get
+                Dim obj As Object = ResourceManager.GetObject("360_F_33162456_ACWbDaLROv5w9505bsmSxm7jO0KQmxQm", resourceCulture)
+                Return CType(obj,System.Drawing.Bitmap)
+            End Get
+        End Property
+        
+        '''<summary>
+        '''  Recherche une ressource localisée de type System.Drawing.Bitmap.
+        '''</summary>
         Friend ReadOnly Property Capture_d_écran_2025_09_28_171703() As System.Drawing.Bitmap
             Get
                 Dim obj As Object = ResourceManager.GetObject("Capture d'écran 2025-09-28 171703", resourceCulture)

@@ -28,7 +28,6 @@ Public Class GestionMembres
         ComboBoxRole.Items.AddRange(New String() {"Manager", "Coach", "Nutritionniste", "Réceptionniste", "Technicien"})
 
         GroupBoxAjout.Visible = False
-
         ' Charger les données depuis le fichier
         ChargerFichier()
         RafraichirListe()
@@ -52,7 +51,6 @@ Public Class GestionMembres
         RafraichirListe()
         EffacerChamps()
     End Sub
-
     ' Modifier un membre
     Private Sub BtnModifier_Click(sender As Object, e As EventArgs) Handles BtnModifier.Click
         If DataGridView1.CurrentRow IsNot Nothing Then
@@ -193,11 +191,4 @@ Public Class GestionMembres
     Private Sub CheckBoxAjout_CheckedChanged(sender As Object, e As EventArgs) Handles CheckBoxAjout.CheckedChanged
         GroupBoxAjout.Visible = CheckBoxAjout.Checked
     End Sub
-    ' ✅ Bouton Retour
-    Private Sub BtnRetour_Click(sender As Object, e As EventArgs) Handles BtnRetour.Click
-        Dim menu As New acceuil()
-        menu.Show()
-        Me.Hide()
-    End Sub
-
 End Class

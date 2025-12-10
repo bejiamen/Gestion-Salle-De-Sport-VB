@@ -48,7 +48,6 @@ Partial Class GestionMembres
         Label7 = New Label()
         TxtNom = New TextBox()
         Label6 = New Label()
-        BtnRetour = New Button()
         CType(DataGridView1, ComponentModel.ISupportInitialize).BeginInit()
         GroupBoxAjout.SuspendLayout()
         SuspendLayout()
@@ -265,17 +264,6 @@ Partial Class GestionMembres
         Label6.Size = New Size(90, 24)
         Label6.TabIndex = 6
         Label6.Text = "NOM"
-        ' 
-        ' BtnRetour
-        ' 
-        BtnRetour.BackgroundImage = CType(resources.GetObject("BtnRetour.BackgroundImage"), Image)
-        BtnRetour.BackgroundImageLayout = ImageLayout.Stretch
-        BtnRetour.FlatStyle = FlatStyle.Flat
-        BtnRetour.Location = New Point(1099, 498)
-        BtnRetour.Name = "BtnRetour"
-        BtnRetour.Size = New Size(68, 44)
-        BtnRetour.TabIndex = 16
-        BtnRetour.UseVisualStyleBackColor = True
         ' 
         ' GestionMembres
         ' 

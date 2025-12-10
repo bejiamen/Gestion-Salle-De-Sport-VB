@@ -22,7 +22,6 @@ Partial Class FormAbonnés
     'Ne la modifiez pas à l'aide de l'éditeur de code.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
-        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(FormAbonnés))
         BtnModifier = New Button()
         BtnAjouter = New Button()
         BtnSupprimer = New Button()
@@ -38,7 +37,6 @@ Partial Class FormAbonnés
         Label5 = New Label()
         Label6 = New Label()
         TxtTel = New TextBox()
-        BtnRetour = New Button()
         BtnRechercher = New Button()
         ResultatLabel = New Label()
         DgvAbonnes = New DataGridView()
@@ -165,17 +163,6 @@ Partial Class FormAbonnés
         TxtTel.Size = New Size(243, 23)
         TxtTel.TabIndex = 14
         ' 
-        ' BtnRetour
-        ' 
-        BtnRetour.BackgroundImage = CType(resources.GetObject("BtnRetour.BackgroundImage"), Image)
-        BtnRetour.BackgroundImageLayout = ImageLayout.Stretch
-        BtnRetour.FlatStyle = FlatStyle.Flat
-        BtnRetour.Location = New Point(735, 504)
-        BtnRetour.Name = "BtnRetour"
-        BtnRetour.Size = New Size(68, 44)
-        BtnRetour.TabIndex = 15
-        BtnRetour.UseVisualStyleBackColor = True
-        ' 
         ' BtnRechercher
         ' 
         BtnRechercher.Location = New Point(629, 136)
@@ -229,7 +216,6 @@ Partial Class FormAbonnés
         Controls.Add(DgvAbonnes)
         Controls.Add(ResultatLabel)
         Controls.Add(BtnRechercher)
-        Controls.Add(BtnRetour)
         Controls.Add(TxtTel)
         Controls.Add(Label6)
         Controls.Add(Label5)
@@ -267,7 +253,6 @@ Partial Class FormAbonnés
     Friend WithEvents Label5 As Label
     Friend WithEvents Label6 As Label
     Friend WithEvents TxtTel As TextBox
-    Friend WithEvents BtnRetour As Button
     Friend WithEvents BtnRechercher As Button
     Friend WithEvents ResultatLabel As Label
     Friend WithEvents DgvAbonnes As DataGridView
