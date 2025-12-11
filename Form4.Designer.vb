@@ -55,7 +55,7 @@ Partial Class Form_activité_sportif
         ' 
         ' Btnrenforcement
         ' 
-        Btnrenforcement.Location = New Point(196, 285)
+        Btnrenforcement.Location = New Point(155, 272)
         Btnrenforcement.Name = "Btnrenforcement"
         Btnrenforcement.Size = New Size(119, 56)
         Btnrenforcement.TabIndex = 17
@@ -64,7 +64,7 @@ Partial Class Form_activité_sportif
         ' 
         ' Btnccollectifs
         ' 
-        Btnccollectifs.Location = New Point(347, 285)
+        Btnccollectifs.Location = New Point(296, 272)
         Btnccollectifs.Name = "Btnccollectifs"
         Btnccollectifs.Size = New Size(119, 56)
         Btnccollectifs.TabIndex = 18
@@ -73,7 +73,7 @@ Partial Class Form_activité_sportif
         ' 
         ' Btncardio
         ' 
-        Btncardio.Location = New Point(49, 285)
+        Btncardio.Location = New Point(12, 272)
         Btncardio.Name = "Btncardio"
         Btncardio.Size = New Size(119, 56)
         Btncardio.TabIndex = 19
@@ -82,7 +82,7 @@ Partial Class Form_activité_sportif
         ' 
         ' Btncfemme
         ' 
-        Btncfemme.Location = New Point(49, 371)
+        Btncfemme.Location = New Point(12, 347)
         Btncfemme.Name = "Btncfemme"
         Btncfemme.Size = New Size(119, 55)
         Btncfemme.TabIndex = 20
@@ -91,7 +91,7 @@ Partial Class Form_activité_sportif
         ' 
         ' BtnMMA
         ' 
-        BtnMMA.Location = New Point(487, 285)
+        BtnMMA.Location = New Point(431, 272)
         BtnMMA.Name = "BtnMMA"
         BtnMMA.Size = New Size(119, 56)
         BtnMMA.TabIndex = 21
@@ -100,7 +100,7 @@ Partial Class Form_activité_sportif
         ' 
         ' Btnstretching
         ' 
-        Btnstretching.Location = New Point(347, 371)
+        Btnstretching.Location = New Point(296, 346)
         Btnstretching.Name = "Btnstretching"
         Btnstretching.Size = New Size(119, 56)
         Btnstretching.TabIndex = 22
@@ -109,7 +109,7 @@ Partial Class Form_activité_sportif
         ' 
         ' Btnyoga
         ' 
-        Btnyoga.Location = New Point(196, 371)
+        Btnyoga.Location = New Point(155, 347)
         Btnyoga.Name = "Btnyoga"
         Btnyoga.Size = New Size(119, 56)
         Btnyoga.TabIndex = 23
@@ -118,7 +118,7 @@ Partial Class Form_activité_sportif
         ' 
         ' Btncrossfit
         ' 
-        Btncrossfit.Location = New Point(487, 371)
+        Btncrossfit.Location = New Point(431, 346)
         Btncrossfit.Name = "Btncrossfit"
         Btncrossfit.Size = New Size(119, 56)
         Btncrossfit.TabIndex = 24
@@ -129,16 +129,16 @@ Partial Class Form_activité_sportif
         ' 
         Label1.BackColor = Color.FromArgb(CByte(255), CByte(128), CByte(128))
         Label1.ForeColor = Color.Maroon
-        Label1.Location = New Point(612, 272)
+        Label1.Location = New Point(556, 272)
         Label1.Name = "Label1"
-        Label1.Size = New Size(185, 82)
+        Label1.Size = New Size(232, 97)
         Label1.TabIndex = 25
         Label1.Text = "Rq: les ""OPEN MAT"" ça veut dire que la salle est ouverte à tous " & vbCrLf & "mais pour les jours au cours de  la semaine elle est ouverte seulement pour les abonnés" & vbCrLf & "."
         ' 
         ' BtnRetour
         ' 
         BtnRetour.Image = CType(resources.GetObject("BtnRetour.Image"), Image)
-        BtnRetour.Location = New Point(635, 366)
+        BtnRetour.Location = New Point(653, 372)
         BtnRetour.Name = "BtnRetour"
         BtnRetour.Size = New Size(135, 66)
         BtnRetour.TabIndex = 26

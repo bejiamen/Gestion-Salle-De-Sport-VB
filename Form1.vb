@@ -24,9 +24,9 @@ Public Class acceuil
 
     ' BtnPlannings → Gestion des Plannings
     Private Sub BtnPlannings_Click(sender As Object, e As EventArgs) Handles BtnPlannings.Click
-        'Dim f As New Form5()
-        'f.Show()
-        'Me.Hide()
+        Dim f As New Gestion_Planning()
+        f.Show()
+        Me.Hide()
     End Sub
 
     ' BtnPaiements → Abonnements & Paiements
@@ -41,7 +41,5 @@ Public Class acceuil
         Application.Exit()
     End Sub
 
-    Private Sub acceuil_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
-    End Sub
 End Class

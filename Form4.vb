@@ -1,11 +1,29 @@
-﻿Public Class Form_activité_sportif
+﻿Imports System.IO
+
+Public Class Form_activité_sportif
+    Private Sub SauverPlanning()
+        Dim filePath As String = "planning.txt"
+
+        ' Always overwrite the file instead of appending
+        Using writer As New StreamWriter(filePath, False)
+            For Each row As DataGridViewRow In DataGridView1.Rows
+                ' Only take cell values (ignore row header)
+                Dim infos = row.Cells.Cast(Of DataGridViewCell) _
+                .Select(Function(c) If(c.Value?.ToString(), ""))
+                writer.WriteLine(String.Join(";", infos))
+            Next
+        End Using
+    End Sub
+
+    Private Sub Form_activité_sportif_FormClosing(sender As Object, e As FormClosingEventArgs) Handles MyBase.FormClosing
+        SauverPlanning()
+    End Sub
+
+
+
 
     ' ✅ afin de realiser le planning horraire du salle de sport
     Private Sub Form_activité_sportif_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-        ' Nettoyer le DataGridView avant de recréer les colonnes/lignes
-
-
-
         ' Colonnes = jours de la semaine
         Dim jours() As String = {"Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi", "Dimanche"}
         For Each jour As String In jours

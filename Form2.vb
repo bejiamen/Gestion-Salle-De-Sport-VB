@@ -264,17 +264,17 @@
                 If infos.Length = 7 Then
                     Dim cin = infos(3)
                     Dim email = infos(4)
-                    If cin = TxtCin.Text.Trim() Or email = TxtAdresse.Text.Trim() Then
+                    If cin = TxtCin.Text.Trim() Or email = TxtAdresse.Text.Trim() Then 'Trim pour supprimer les espaces avant et après la saisie
                         resultats.Add(ligne)
                     End If
                 End If
             Next
 
             If resultats.Count > 0 Then
-                ResultatLabel.Text = "✅ Abonné trouvé : " & resultats(0)
+                ResultatLabel.Text = " Abonné trouvé : " & resultats(0)
                 ResultatLabel.ForeColor = Color.Green
             Else
-                ResultatLabel.Text = "❌ Cet abonné n'existe pas. Voulez-vous l'ajouter ?"
+                ResultatLabel.Text = " Cet abonné n'existe pas. Voulez-vous l'ajouter ?"
                 ResultatLabel.ForeColor = Color.Red
             End If
 
@@ -292,14 +292,14 @@
             Next
 
             If resultats.Count = 0 Then
-                ResultatLabel.Text = "❌ Cet abonné n'existe pas. Voulez-vous l'ajouter ?"
+                ResultatLabel.Text = " Cet abonné n'existe pas. Voulez-vous l'ajouter ?"
                 ResultatLabel.ForeColor = Color.Red
             ElseIf resultats.Count = 1 Then
-                ' ✅ Un seul trouvé → on l’accepte directement
+                '  Un seul trouvé → on l’accepte directement
                 Dim infos = resultats(0).Split(";"c)
                 If infos.Length = 7 Then
                     ResultatLabel.Text =
-                        "✅ Abonné trouvé :" & Environment.NewLine &
+                        " Abonné trouvé :" & Environment.NewLine &
                         "Nom : " & infos(0) & Environment.NewLine &
                         "Prénom : " & infos(1) & Environment.NewLine &
                         "Date de naissance : " & infos(2) & Environment.NewLine &
@@ -311,8 +311,8 @@
                 End If
                 ResultatLabel.ForeColor = Color.Green
             Else
-                ' ⚠️ Plusieurs trouvés → demander CIN ou Email
-                ResultatLabel.Text = "⚠️ Plusieurs abonnés portent ce nom. Veuillez préciser le CIN ou l'Email."
+                '  Plusieurs trouvés → demander CIN ou Email
+                ResultatLabel.Text = " Plusieurs abonnés portent ce nom. Veuillez préciser le CIN ou l'Email."
                 ResultatLabel.ForeColor = Color.Red
             End If
 
@@ -322,7 +322,7 @@
         End If
     End Sub
 
-    ' ✅ Bouton Retour
+    '  Bouton Retour
     Private Sub BtnRetour_Click(sender As Object, e As EventArgs) Handles BtnRetour.Click
         Dim menu As New acceuil()
         menu.Show()
