@@ -55,24 +55,28 @@ Partial Class GestionMembres
         ' 
         ' Label1
         ' 
+        Label1.BackColor = Color.Transparent
         Label1.Location = New Point(519, 23)
         Label1.Name = "Label1"
-        Label1.Size = New Size(192, 32)
+        Label1.Size = New Size(756, 32)
         Label1.TabIndex = 0
         Label1.Text = "GESTION DES PERSONNELS"
+        Label1.TextAlign = ContentAlignment.MiddleCenter
         ' 
         ' CheckBoxAjout
         ' 
-        CheckBoxAjout.AutoSize = True
-        CheckBoxAjout.Location = New Point(152, 144)
+        CheckBoxAjout.BackColor = Color.Transparent
+        CheckBoxAjout.ForeColor = SystemColors.ControlText
+        CheckBoxAjout.Location = New Point(205, 552)
         CheckBoxAjout.Name = "CheckBoxAjout"
-        CheckBoxAjout.Size = New Size(55, 19)
+        CheckBoxAjout.Size = New Size(134, 50)
         CheckBoxAjout.TabIndex = 1
         CheckBoxAjout.Text = "Ajout"
-        CheckBoxAjout.UseVisualStyleBackColor = True
+        CheckBoxAjout.UseVisualStyleBackColor = False
         ' 
         ' Label2
         ' 
+        Label2.BackColor = Color.SeaShell
         Label2.Location = New Point(287, 145)
         Label2.Name = "Label2"
         Label2.Size = New Size(110, 31)
@@ -81,6 +85,7 @@ Partial Class GestionMembres
         ' 
         ' Label3
         ' 
+        Label3.BackColor = Color.SeaShell
         Label3.Location = New Point(449, 174)
         Label3.Name = "Label3"
         Label3.Size = New Size(90, 20)
@@ -89,6 +94,7 @@ Partial Class GestionMembres
         ' 
         ' Label4
         ' 
+        Label4.BackColor = Color.SeaShell
         Label4.Location = New Point(449, 109)
         Label4.Name = "Label4"
         Label4.Size = New Size(90, 24)
@@ -97,6 +103,7 @@ Partial Class GestionMembres
         ' 
         ' TxtRechercheNom
         ' 
+        TxtRechercheNom.BackColor = Color.SeaShell
         TxtRechercheNom.Location = New Point(558, 106)
         TxtRechercheNom.Name = "TxtRechercheNom"
         TxtRechercheNom.Size = New Size(100, 23)
@@ -104,6 +111,7 @@ Partial Class GestionMembres
         ' 
         ' TxtRecherchePrenom
         ' 
+        TxtRecherchePrenom.BackColor = Color.SeaShell
         TxtRecherchePrenom.Location = New Point(558, 171)
         TxtRecherchePrenom.Name = "TxtRecherchePrenom"
         TxtRecherchePrenom.Size = New Size(100, 23)
@@ -111,6 +119,7 @@ Partial Class GestionMembres
         ' 
         ' Label5
         ' 
+        Label5.BackColor = Color.SeaShell
         Label5.Location = New Point(519, 144)
         Label5.Name = "Label5"
         Label5.Size = New Size(26, 16)
@@ -119,41 +128,46 @@ Partial Class GestionMembres
         ' 
         ' BtnModifier
         ' 
-        BtnModifier.Location = New Point(878, 94)
+        BtnModifier.BackColor = Color.SeaShell
+        BtnModifier.Location = New Point(1063, 77)
         BtnModifier.Name = "BtnModifier"
         BtnModifier.Size = New Size(133, 39)
         BtnModifier.TabIndex = 8
         BtnModifier.Text = "Mettre a jour "
-        BtnModifier.UseVisualStyleBackColor = True
+        BtnModifier.UseVisualStyleBackColor = False
         ' 
         ' BtnSupprimer
         ' 
-        BtnSupprimer.Location = New Point(878, 159)
+        BtnSupprimer.BackColor = Color.SeaShell
+        BtnSupprimer.Location = New Point(1063, 160)
         BtnSupprimer.Name = "BtnSupprimer"
         BtnSupprimer.Size = New Size(133, 42)
         BtnSupprimer.TabIndex = 9
         BtnSupprimer.Text = "Supprimer"
-        BtnSupprimer.UseVisualStyleBackColor = True
+        BtnSupprimer.UseVisualStyleBackColor = False
         ' 
         ' BtnRechercher
         ' 
-        BtnRechercher.Location = New Point(686, 132)
+        BtnRechercher.BackColor = Color.SeaShell
+        BtnRechercher.Location = New Point(827, 109)
         BtnRechercher.Name = "BtnRechercher"
         BtnRechercher.Size = New Size(133, 39)
         BtnRechercher.TabIndex = 10
         BtnRechercher.Text = "Consulter"
-        BtnRechercher.UseVisualStyleBackColor = True
+        BtnRechercher.UseVisualStyleBackColor = False
         ' 
         ' DataGridView1
         ' 
+        DataGridView1.BackgroundColor = Color.SeaShell
         DataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        DataGridView1.Location = New Point(24, 212)
+        DataGridView1.Location = New Point(491, 207)
         DataGridView1.Name = "DataGridView1"
-        DataGridView1.Size = New Size(1062, 208)
+        DataGridView1.Size = New Size(643, 208)
         DataGridView1.TabIndex = 11
         ' 
         ' GroupBoxAjout
         ' 
+        GroupBoxAjout.BackColor = Color.Transparent
         GroupBoxAjout.Controls.Add(BtnAjouter)
         GroupBoxAjout.Controls.Add(ComboBoxRole)
         GroupBoxAjout.Controls.Add(DateTimePicker1)
@@ -166,33 +180,37 @@ Partial Class GestionMembres
         GroupBoxAjout.Controls.Add(Label7)
         GroupBoxAjout.Controls.Add(TxtNom)
         GroupBoxAjout.Controls.Add(Label6)
-        GroupBoxAjout.Location = New Point(24, 426)
+        GroupBoxAjout.ForeColor = Color.SeaShell
+        GroupBoxAjout.Location = New Point(638, 465)
         GroupBoxAjout.Name = "GroupBoxAjout"
-        GroupBoxAjout.Size = New Size(987, 206)
+        GroupBoxAjout.Size = New Size(637, 206)
         GroupBoxAjout.TabIndex = 12
         GroupBoxAjout.TabStop = False
         GroupBoxAjout.Text = "Ajouter un nouveau membre"
         ' 
         ' BtnAjouter
         ' 
-        BtnAjouter.Location = New Point(734, 95)
+        BtnAjouter.BackColor = Color.SeaShell
+        BtnAjouter.Location = New Point(457, 154)
         BtnAjouter.Name = "BtnAjouter"
         BtnAjouter.Size = New Size(133, 39)
         BtnAjouter.TabIndex = 13
         BtnAjouter.Text = "Ajouter"
-        BtnAjouter.UseVisualStyleBackColor = True
+        BtnAjouter.UseVisualStyleBackColor = False
         ' 
         ' ComboBoxRole
         ' 
+        ComboBoxRole.BackColor = Color.SeaShell
         ComboBoxRole.FormattingEnabled = True
-        ComboBoxRole.Location = New Point(442, 142)
+        ComboBoxRole.Location = New Point(457, 104)
         ComboBoxRole.Name = "ComboBoxRole"
         ComboBoxRole.Size = New Size(121, 23)
         ComboBoxRole.TabIndex = 16
         ' 
         ' DateTimePicker1
         ' 
-        DateTimePicker1.Location = New Point(416, 77)
+        DateTimePicker1.CalendarTitleBackColor = Color.SeaShell
+        DateTimePicker1.Location = New Point(425, 42)
         DateTimePicker1.Name = "DateTimePicker1"
         DateTimePicker1.Size = New Size(200, 23)
         DateTimePicker1.TabIndex = 15
@@ -200,7 +218,7 @@ Partial Class GestionMembres
         ' 
         ' Label10
         ' 
-        Label10.Location = New Point(442, 38)
+        Label10.Location = New Point(457, 19)
         Label10.Name = "Label10"
         Label10.Size = New Size(121, 20)
         Label10.TabIndex = 14
@@ -208,6 +226,7 @@ Partial Class GestionMembres
         ' 
         ' TxtEmail
         ' 
+        TxtEmail.BackColor = Color.SeaShell
         TxtEmail.Location = New Point(130, 171)
         TxtEmail.Name = "TxtEmail"
         TxtEmail.Size = New Size(192, 23)
@@ -223,6 +242,7 @@ Partial Class GestionMembres
         ' 
         ' TxtCIN
         ' 
+        TxtCIN.BackColor = Color.SeaShell
         TxtCIN.Location = New Point(130, 128)
         TxtCIN.Name = "TxtCIN"
         TxtCIN.Size = New Size(192, 23)
@@ -238,6 +258,7 @@ Partial Class GestionMembres
         ' 
         ' TxtPrenom
         ' 
+        TxtPrenom.BackColor = Color.SeaShell
         TxtPrenom.Location = New Point(130, 73)
         TxtPrenom.Name = "TxtPrenom"
         TxtPrenom.Size = New Size(192, 23)
@@ -253,6 +274,7 @@ Partial Class GestionMembres
         ' 
         ' TxtNom
         ' 
+        TxtNom.BackColor = Color.SeaShell
         TxtNom.Location = New Point(130, 35)
         TxtNom.Name = "TxtNom"
         TxtNom.Size = New Size(192, 23)
@@ -269,7 +291,7 @@ Partial Class GestionMembres
         ' BtnRetour
         ' 
         BtnRetour.Image = CType(resources.GetObject("BtnRetour.Image"), Image)
-        BtnRetour.Location = New Point(1031, 553)
+        BtnRetour.Location = New Point(1713, 785)
         BtnRetour.Name = "BtnRetour"
         BtnRetour.Size = New Size(136, 66)
         BtnRetour.TabIndex = 20
@@ -280,7 +302,9 @@ Partial Class GestionMembres
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(1179, 644)
+        BackgroundImage = My.Resources.Resources.backpersonnel
+        BackgroundImageLayout = ImageLayout.Stretch
+        ClientSize = New Size(1802, 934)
         Controls.Add(BtnRetour)
         Controls.Add(GroupBoxAjout)
         Controls.Add(DataGridView1)
@@ -295,6 +319,7 @@ Partial Class GestionMembres
         Controls.Add(Label2)
         Controls.Add(CheckBoxAjout)
         Controls.Add(Label1)
+        DoubleBuffered = True
         Name = "GestionMembres"
         Text = "FormGpersonnel"
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()

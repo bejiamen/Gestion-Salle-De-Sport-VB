@@ -49,34 +49,38 @@ Partial Class FormAbonnés
         ' 
         ' BtnModifier
         ' 
-        BtnModifier.Location = New Point(439, 71)
+        BtnModifier.BackColor = Color.SeaShell
+        BtnModifier.Location = New Point(1117, 68)
         BtnModifier.Name = "BtnModifier"
         BtnModifier.Size = New Size(150, 50)
         BtnModifier.TabIndex = 0
         BtnModifier.Text = "Modifier"
         BtnModifier.TextImageRelation = TextImageRelation.ImageBeforeText
-        BtnModifier.UseVisualStyleBackColor = True
+        BtnModifier.UseVisualStyleBackColor = False
         ' 
         ' BtnAjouter
         ' 
-        BtnAjouter.Location = New Point(629, 71)
+        BtnAjouter.BackColor = Color.SeaShell
+        BtnAjouter.Location = New Point(936, 68)
         BtnAjouter.Name = "BtnAjouter"
         BtnAjouter.Size = New Size(150, 50)
         BtnAjouter.TabIndex = 1
         BtnAjouter.Text = "Ajouter"
-        BtnAjouter.UseVisualStyleBackColor = True
+        BtnAjouter.UseVisualStyleBackColor = False
         ' 
         ' BtnSupprimer
         ' 
-        BtnSupprimer.Location = New Point(439, 136)
+        BtnSupprimer.BackColor = Color.SeaShell
+        BtnSupprimer.Location = New Point(561, 68)
         BtnSupprimer.Name = "BtnSupprimer"
         BtnSupprimer.Size = New Size(150, 50)
         BtnSupprimer.TabIndex = 2
         BtnSupprimer.Text = "Supprimer"
-        BtnSupprimer.UseVisualStyleBackColor = True
+        BtnSupprimer.UseVisualStyleBackColor = False
         ' 
         ' TxtNom
         ' 
+        TxtNom.BackColor = Color.SeaShell
         TxtNom.Location = New Point(151, 68)
         TxtNom.Name = "TxtNom"
         TxtNom.Size = New Size(243, 23)
@@ -84,6 +88,7 @@ Partial Class FormAbonnés
         ' 
         ' TxtPrenom
         ' 
+        TxtPrenom.BackColor = Color.SeaShell
         TxtPrenom.Location = New Point(151, 113)
         TxtPrenom.Name = "TxtPrenom"
         TxtPrenom.Size = New Size(243, 23)
@@ -91,6 +96,7 @@ Partial Class FormAbonnés
         ' 
         ' TxtDateNaissance
         ' 
+        TxtDateNaissance.BackColor = Color.SeaShell
         TxtDateNaissance.Location = New Point(151, 151)
         TxtDateNaissance.Name = "TxtDateNaissance"
         TxtDateNaissance.Size = New Size(243, 23)
@@ -98,6 +104,7 @@ Partial Class FormAbonnés
         ' 
         ' TxtCin
         ' 
+        TxtCin.BackColor = Color.SeaShell
         TxtCin.Location = New Point(151, 195)
         TxtCin.Name = "TxtCin"
         TxtCin.Size = New Size(243, 23)
@@ -105,6 +112,7 @@ Partial Class FormAbonnés
         ' 
         ' TxtAdresse
         ' 
+        TxtAdresse.BackColor = Color.SeaShell
         TxtAdresse.Location = New Point(151, 233)
         TxtAdresse.Name = "TxtAdresse"
         TxtAdresse.Size = New Size(243, 23)
@@ -112,7 +120,8 @@ Partial Class FormAbonnés
         ' 
         ' Label1
         ' 
-        Label1.Location = New Point(45, 71)
+        Label1.BackColor = Color.SeaShell
+        Label1.Location = New Point(45, 68)
         Label1.Name = "Label1"
         Label1.Size = New Size(100, 23)
         Label1.TabIndex = 8
@@ -120,6 +129,7 @@ Partial Class FormAbonnés
         ' 
         ' Label2
         ' 
+        Label2.BackColor = Color.SeaShell
         Label2.Location = New Point(45, 113)
         Label2.Name = "Label2"
         Label2.Size = New Size(100, 23)
@@ -128,6 +138,7 @@ Partial Class FormAbonnés
         ' 
         ' Label3
         ' 
+        Label3.BackColor = Color.SeaShell
         Label3.Location = New Point(45, 151)
         Label3.Name = "Label3"
         Label3.Size = New Size(100, 23)
@@ -136,6 +147,7 @@ Partial Class FormAbonnés
         ' 
         ' Label4
         ' 
+        Label4.BackColor = Color.SeaShell
         Label4.Location = New Point(45, 195)
         Label4.Name = "Label4"
         Label4.Size = New Size(100, 23)
@@ -144,6 +156,7 @@ Partial Class FormAbonnés
         ' 
         ' Label5
         ' 
+        Label5.BackColor = Color.SeaShell
         Label5.Location = New Point(45, 233)
         Label5.Name = "Label5"
         Label5.Size = New Size(100, 23)
@@ -152,6 +165,7 @@ Partial Class FormAbonnés
         ' 
         ' Label6
         ' 
+        Label6.BackColor = Color.SeaShell
         Label6.Location = New Point(45, 277)
         Label6.Name = "Label6"
         Label6.Size = New Size(100, 23)
@@ -160,6 +174,7 @@ Partial Class FormAbonnés
         ' 
         ' TxtTel
         ' 
+        TxtTel.BackColor = Color.SeaShell
         TxtTel.Location = New Point(151, 277)
         TxtTel.Name = "TxtTel"
         TxtTel.Size = New Size(243, 23)
@@ -167,15 +182,18 @@ Partial Class FormAbonnés
         ' 
         ' BtnRechercher
         ' 
-        BtnRechercher.Location = New Point(629, 136)
+        BtnRechercher.BackColor = Color.SeaShell
+        BtnRechercher.Location = New Point(751, 68)
         BtnRechercher.Name = "BtnRechercher"
         BtnRechercher.Size = New Size(150, 50)
         BtnRechercher.TabIndex = 16
         BtnRechercher.Text = "Recherche"
-        BtnRechercher.UseVisualStyleBackColor = True
+        BtnRechercher.UseVisualStyleBackColor = False
         ' 
         ' ResultatLabel
         ' 
+        ResultatLabel.BackColor = Color.Transparent
+        ResultatLabel.BorderStyle = BorderStyle.Fixed3D
         ResultatLabel.Location = New Point(12, 434)
         ResultatLabel.Name = "ResultatLabel"
         ResultatLabel.Size = New Size(405, 130)
@@ -183,18 +201,19 @@ Partial Class FormAbonnés
         ' 
         ' DgvAbonnes
         ' 
-        DgvAbonnes.BackgroundColor = SystemColors.ButtonFace
+        DgvAbonnes.BackgroundColor = Color.SeaShell
         DgvAbonnes.ClipboardCopyMode = DataGridViewClipboardCopyMode.Disable
         DgvAbonnes.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        DgvAbonnes.Location = New Point(439, 211)
+        DgvAbonnes.Location = New Point(628, 135)
         DgvAbonnes.Name = "DgvAbonnes"
         DgvAbonnes.ReadOnly = True
         DgvAbonnes.SelectionMode = DataGridViewSelectionMode.FullRowSelect
-        DgvAbonnes.Size = New Size(364, 276)
+        DgvAbonnes.Size = New Size(1090, 258)
         DgvAbonnes.TabIndex = 18
         ' 
         ' Txtsex
         ' 
+        Txtsex.BackColor = Color.SeaShell
         Txtsex.Location = New Point(151, 320)
         Txtsex.Name = "Txtsex"
         Txtsex.Size = New Size(243, 23)
@@ -202,6 +221,7 @@ Partial Class FormAbonnés
         ' 
         ' Label7
         ' 
+        Label7.BackColor = Color.SeaShell
         Label7.Location = New Point(45, 320)
         Label7.Name = "Label7"
         Label7.Size = New Size(100, 23)
@@ -211,7 +231,7 @@ Partial Class FormAbonnés
         ' BtnRetour
         ' 
         BtnRetour.Image = CType(resources.GetObject("BtnRetour.Image"), Image)
-        BtnRetour.Location = New Point(879, 498)
+        BtnRetour.Location = New Point(1229, 648)
         BtnRetour.Name = "BtnRetour"
         BtnRetour.Size = New Size(136, 66)
         BtnRetour.TabIndex = 21
@@ -222,7 +242,8 @@ Partial Class FormAbonnés
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(1051, 597)
+        BackgroundImage = My.Resources.Resources.backabonne
+        ClientSize = New Size(1782, 908)
         Controls.Add(BtnRetour)
         Controls.Add(Label7)
         Controls.Add(Txtsex)

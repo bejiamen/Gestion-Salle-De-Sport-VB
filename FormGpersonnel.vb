@@ -198,4 +198,8 @@ Public Class GestionMembres
         menu.Show()
         Me.Hide()
     End Sub
+
+    Private Sub GroupBoxAjout_Enter(sender As Object, e As EventArgs) Handles GroupBoxAjout.Enter
+
+    End Sub
 End Class

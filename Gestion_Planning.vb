@@ -49,4 +49,30 @@ Public Class Gestion_Planning
         Me.Hide()
     End Sub
 
+    Private Sub BtnModifier_Click(sender As Object, e As EventArgs) Handles BtnModifier.Click
+
+
+        Dim currentCin = DataGridView1.SelectedRows(0).Cells("Cin").Value.ToString()
+        Dim currentEmail = DataGridView1.SelectedRows(0).Cells("adresse").Value.ToString()
+        Dim currentTel = DataGridView1.SelectedRows(0).Cells("Tel").Value.ToString()
+
+
+
+        Dim index = DataGridView1.SelectedRows(0).Index
+        DataGridView1.Rows(index).SetValues(TxtNom.Text, TxtPrenom.Text, TxtDateNaissance.Text, TxtCin.Text, TxtAdresse.Text, TxtTel.Text, Txtsex.Text)
+
+        Dim lignes As New List(Of String)
+        For Each row As DataGridViewRow In DataGridView1.Rows
+            If Not row.IsNewRow Then
+                lignes.Add(String.Join(";", row.Cells.Cast(Of DataGridViewCell).Select(Function(c) c.Value?.ToString())))
+            End If
+        Next
+        System.IO.File.WriteAllLines("planning.txt", lignes)
+
+        ResultatLabel.Text = "Cour modifié avec succès."
+        ResultatLabel.ForeColor = Color.Green
+
+
+    End Sub
+
 End Class

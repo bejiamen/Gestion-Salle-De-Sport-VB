@@ -43,9 +43,9 @@ Partial Class Form_activité_sportif
         DataGridView1.AllowUserToDeleteRows = False
         DataGridView1.AllowUserToResizeColumns = False
         DataGridView1.AllowUserToResizeRows = False
-        DataGridView1.BackgroundColor = SystemColors.ButtonHighlight
+        DataGridView1.BackgroundColor = Color.FloralWhite
         DataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        DataGridView1.Location = New Point(3, 12)
+        DataGridView1.Location = New Point(345, 142)
         DataGridView1.MultiSelect = False
         DataGridView1.Name = "DataGridView1"
         DataGridView1.ReadOnly = True
@@ -55,90 +55,114 @@ Partial Class Form_activité_sportif
         ' 
         ' Btnrenforcement
         ' 
-        Btnrenforcement.Location = New Point(155, 272)
+        Btnrenforcement.BackColor = Color.FromArgb(CByte(255), CByte(224), CByte(192))
+        Btnrenforcement.ForeColor = SystemColors.ControlText
+        Btnrenforcement.ImageAlign = ContentAlignment.BottomLeft
+        Btnrenforcement.Location = New Point(860, 423)
         Btnrenforcement.Name = "Btnrenforcement"
         Btnrenforcement.Size = New Size(119, 56)
         Btnrenforcement.TabIndex = 17
         Btnrenforcement.Text = "Cour Renforcement"
-        Btnrenforcement.UseVisualStyleBackColor = True
+        Btnrenforcement.UseVisualStyleBackColor = False
         ' 
         ' Btnccollectifs
         ' 
-        Btnccollectifs.Location = New Point(296, 272)
+        Btnccollectifs.BackColor = Color.FromArgb(CByte(255), CByte(224), CByte(192))
+        Btnccollectifs.ForeColor = SystemColors.ControlText
+        Btnccollectifs.ImageAlign = ContentAlignment.BottomLeft
+        Btnccollectifs.Location = New Point(526, 422)
         Btnccollectifs.Name = "Btnccollectifs"
         Btnccollectifs.Size = New Size(119, 56)
         Btnccollectifs.TabIndex = 18
         Btnccollectifs.Text = "Cour Collectif"
-        Btnccollectifs.UseVisualStyleBackColor = True
+        Btnccollectifs.UseVisualStyleBackColor = False
         ' 
         ' Btncardio
         ' 
-        Btncardio.Location = New Point(12, 272)
+        Btncardio.BackColor = Color.FromArgb(CByte(255), CByte(224), CByte(192))
+        Btncardio.ForeColor = SystemColors.ControlText
+        Btncardio.ImageAlign = ContentAlignment.BottomLeft
+        Btncardio.Location = New Point(192, 316)
         Btncardio.Name = "Btncardio"
         Btncardio.Size = New Size(119, 56)
         Btncardio.TabIndex = 19
         Btncardio.Text = "Cour Cardio"
-        Btncardio.UseVisualStyleBackColor = True
+        Btncardio.UseVisualStyleBackColor = False
         ' 
         ' Btncfemme
         ' 
-        Btncfemme.Location = New Point(12, 347)
+        Btncfemme.BackColor = Color.FromArgb(CByte(255), CByte(224), CByte(192))
+        Btncfemme.ForeColor = SystemColors.ControlText
+        Btncfemme.ImageAlign = ContentAlignment.BottomLeft
+        Btncfemme.Location = New Point(192, 422)
         Btncfemme.Name = "Btncfemme"
         Btncfemme.Size = New Size(119, 55)
         Btncfemme.TabIndex = 20
         Btncfemme.Text = "Cour Dance" & vbCrLf & "(femme unique)"
-        Btncfemme.UseVisualStyleBackColor = True
+        Btncfemme.UseVisualStyleBackColor = False
         ' 
         ' BtnMMA
         ' 
-        BtnMMA.Location = New Point(431, 272)
+        BtnMMA.BackColor = Color.FromArgb(CByte(255), CByte(224), CByte(192))
+        BtnMMA.ForeColor = SystemColors.ControlText
+        BtnMMA.ImageAlign = ContentAlignment.BottomLeft
+        BtnMMA.Location = New Point(360, 421)
         BtnMMA.Name = "BtnMMA"
         BtnMMA.Size = New Size(119, 56)
         BtnMMA.TabIndex = 21
         BtnMMA.Text = "Cour MMA"
-        BtnMMA.UseVisualStyleBackColor = True
+        BtnMMA.UseVisualStyleBackColor = False
         ' 
         ' Btnstretching
         ' 
-        Btnstretching.Location = New Point(296, 346)
+        Btnstretching.BackColor = Color.FromArgb(CByte(255), CByte(224), CByte(192))
+        Btnstretching.ForeColor = SystemColors.ControlText
+        Btnstretching.ImageAlign = ContentAlignment.BottomLeft
+        Btnstretching.Location = New Point(698, 423)
         Btnstretching.Name = "Btnstretching"
         Btnstretching.Size = New Size(119, 56)
         Btnstretching.TabIndex = 22
         Btnstretching.Text = "Cour Stretching"
-        Btnstretching.UseVisualStyleBackColor = True
+        Btnstretching.UseVisualStyleBackColor = False
         ' 
         ' Btnyoga
         ' 
-        Btnyoga.Location = New Point(155, 347)
+        Btnyoga.BackColor = Color.FromArgb(CByte(255), CByte(224), CByte(192))
+        Btnyoga.ForeColor = SystemColors.ControlText
+        Btnyoga.ImageAlign = ContentAlignment.BottomLeft
+        Btnyoga.Location = New Point(1019, 423)
         Btnyoga.Name = "Btnyoga"
         Btnyoga.Size = New Size(119, 56)
         Btnyoga.TabIndex = 23
         Btnyoga.Text = "Cour Yoga"
-        Btnyoga.UseVisualStyleBackColor = True
+        Btnyoga.UseVisualStyleBackColor = False
         ' 
         ' Btncrossfit
         ' 
-        Btncrossfit.Location = New Point(431, 346)
+        Btncrossfit.BackColor = Color.FromArgb(CByte(255), CByte(224), CByte(192))
+        Btncrossfit.ForeColor = SystemColors.ControlText
+        Btncrossfit.ImageAlign = ContentAlignment.BottomLeft
+        Btncrossfit.Location = New Point(192, 226)
         Btncrossfit.Name = "Btncrossfit"
         Btncrossfit.Size = New Size(119, 56)
         Btncrossfit.TabIndex = 24
         Btncrossfit.Text = "Cour Cross fit"
-        Btncrossfit.UseVisualStyleBackColor = True
+        Btncrossfit.UseVisualStyleBackColor = False
         ' 
         ' Label1
         ' 
-        Label1.BackColor = Color.FromArgb(CByte(255), CByte(128), CByte(128))
+        Label1.BackColor = Color.Transparent
         Label1.ForeColor = Color.Maroon
-        Label1.Location = New Point(556, 272)
+        Label1.Location = New Point(1160, 247)
         Label1.Name = "Label1"
-        Label1.Size = New Size(232, 97)
+        Label1.Size = New Size(361, 55)
         Label1.TabIndex = 25
         Label1.Text = "Rq: les ""OPEN MAT"" ça veut dire que la salle est ouverte à tous " & vbCrLf & "mais pour les jours au cours de  la semaine elle est ouverte seulement pour les abonnés" & vbCrLf & "."
         ' 
         ' BtnRetour
         ' 
         BtnRetour.Image = CType(resources.GetObject("BtnRetour.Image"), Image)
-        BtnRetour.Location = New Point(653, 372)
+        BtnRetour.Location = New Point(1188, 694)
         BtnRetour.Name = "BtnRetour"
         BtnRetour.Size = New Size(135, 66)
         BtnRetour.TabIndex = 26
@@ -149,7 +173,9 @@ Partial Class Form_activité_sportif
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(800, 450)
+        BackgroundImage = My.Resources.Resources.planing
+        BackgroundImageLayout = ImageLayout.Stretch
+        ClientSize = New Size(1357, 814)
         Controls.Add(BtnRetour)
         Controls.Add(Label1)
         Controls.Add(Btncrossfit)

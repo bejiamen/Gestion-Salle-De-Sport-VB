@@ -24,8 +24,8 @@ Partial Class Gestion_Planning
     Private Sub InitializeComponent()
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Gestion_Planning))
         DataGridView1 = New DataGridView()
-        Button1 = New Button()
         BtnRetour = New Button()
+        BtnModifier = New Button()
         CType(DataGridView1, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
         ' 
@@ -35,9 +35,9 @@ Partial Class Gestion_Planning
         DataGridView1.AllowUserToDeleteRows = False
         DataGridView1.AllowUserToResizeColumns = False
         DataGridView1.AllowUserToResizeRows = False
-        DataGridView1.BackgroundColor = SystemColors.ButtonHighlight
+        DataGridView1.BackgroundColor = Color.SeaShell
         DataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        DataGridView1.Location = New Point(12, 21)
+        DataGridView1.Location = New Point(12, 12)
         DataGridView1.MultiSelect = False
         DataGridView1.Name = "DataGridView1"
         DataGridView1.ReadOnly = True
@@ -45,32 +45,36 @@ Partial Class Gestion_Planning
         DataGridView1.Size = New Size(759, 244)
         DataGridView1.TabIndex = 23
         ' 
-        ' Button1
-        ' 
-        Button1.Location = New Point(183, 296)
-        Button1.Name = "Button1"
-        Button1.Size = New Size(75, 23)
-        Button1.TabIndex = 24
-        Button1.Text = "Button1"
-        Button1.UseVisualStyleBackColor = True
-        ' 
         ' BtnRetour
         ' 
         BtnRetour.Image = CType(resources.GetObject("BtnRetour.Image"), Image)
-        BtnRetour.Location = New Point(599, 332)
+        BtnRetour.Location = New Point(1266, 728)
         BtnRetour.Name = "BtnRetour"
-        BtnRetour.Size = New Size(136, 66)
+        BtnRetour.Size = New Size(164, 58)
         BtnRetour.TabIndex = 25
         BtnRetour.Text = "Button1"
         BtnRetour.UseVisualStyleBackColor = True
+        ' 
+        ' BtnModifier
+        ' 
+        BtnModifier.BackColor = Color.SeaShell
+        BtnModifier.Location = New Point(82, 362)
+        BtnModifier.Name = "BtnModifier"
+        BtnModifier.Size = New Size(150, 50)
+        BtnModifier.TabIndex = 26
+        BtnModifier.Text = "Modifier"
+        BtnModifier.TextImageRelation = TextImageRelation.ImageBeforeText
+        BtnModifier.UseVisualStyleBackColor = False
         ' 
         ' Gestion_Planning
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(800, 450)
+        BackgroundImage = My.Resources.Resources.planing
+        BackgroundImageLayout = ImageLayout.Stretch
+        ClientSize = New Size(1587, 787)
+        Controls.Add(BtnModifier)
         Controls.Add(BtnRetour)
-        Controls.Add(Button1)
         Controls.Add(DataGridView1)
         Name = "Gestion_Planning"
         Text = "Gestion_Planning"
@@ -80,6 +84,6 @@ Partial Class Gestion_Planning
 
 
     Friend WithEvents DataGridView1 As DataGridView
-    Friend WithEvents Button1 As Button
     Friend WithEvents BtnRetour As Button
+    Friend WithEvents BtnModifier As Button
 End Class

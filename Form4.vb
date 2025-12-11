@@ -127,13 +127,13 @@ Public Class Form_activité_sportif
     ' ✅les  Boutons des cours
     'fonction que verif si une cellule est jaune et la remet en blanc car si je veux clicker sur mma 
     'et il y a deja une cellule jaune ca va  faire un conflit pour l'utilisateur
-    Private Sub ResetYellowCells()
+    Private Sub ResetBeigeCells()
         For i As Integer = 0 To DataGridView1.RowCount - 1
             For j As Integer = 0 To DataGridView1.ColumnCount - 1
                 Dim cell = DataGridView1.Rows(i).Cells(j)
 
                 ' Check if the cell background is yellow
-                If cell.Style.BackColor = Color.Yellow Then
+                If cell.Style.BackColor = Color.Beige Then
                     cell.Style.BackColor = Color.White
                     cell.Style.ForeColor = Color.Black
                 End If
@@ -143,14 +143,14 @@ Public Class Form_activité_sportif
 
     ' ✅ Bouton MMA
     Private Sub BtnMMA_Click(sender As Object, e As EventArgs) Handles BtnMMA.Click
-        ResetYellowCells()
+        ResetBeigeCells()
         For i As Integer = 0 To DataGridView1.RowCount - 1
             For j As Integer = 0 To DataGridView1.ColumnCount - 1
                 Dim cell = DataGridView1.Rows(i).Cells(j)
 
                 ' Vérifier si la cellule contient "Cour MMA"
                 If cell.Value IsNot Nothing AndAlso cell.Value.ToString() = "Cour MMA" Then
-                    cell.Style.BackColor = Color.Yellow
+                    cell.Style.BackColor = Color.Beige
                     cell.Style.ForeColor = Color.Black
                 End If
             Next
@@ -158,14 +158,14 @@ Public Class Form_activité_sportif
     End Sub
     ' ✅ Bouton Cross fit
     Private Sub Btncrossfit_Click(sender As Object, e As EventArgs) Handles Btncrossfit.Click
-        ResetYellowCells()
+        ResetBeigeCells()
         For i As Integer = 0 To DataGridView1.RowCount - 1
             For j As Integer = 0 To DataGridView1.ColumnCount - 1
                 Dim cell = DataGridView1.Rows(i).Cells(j)
 
                 ' Vérifier si la cellule contient "Cour MMA"
                 If cell.Value IsNot Nothing AndAlso cell.Value.ToString() = "Cour Cross fit" Then
-                    cell.Style.BackColor = Color.Yellow
+                    cell.Style.BackColor = Color.Beige
                     cell.Style.ForeColor = Color.Black
                 End If
             Next
@@ -173,14 +173,14 @@ Public Class Form_activité_sportif
     End Sub
     ' ✅ Bouton Cour Collectif
     Private Sub Btnccollectifs_Click(sender As Object, e As EventArgs) Handles Btnccollectifs.Click
-        ResetYellowCells()
+        ResetBeigeCells()
         For i As Integer = 0 To DataGridView1.RowCount - 1
             For j As Integer = 0 To DataGridView1.ColumnCount - 1
                 Dim cell = DataGridView1.Rows(i).Cells(j)
 
                 ' Vérifier si la cellule contient "Cour MMA"
                 If cell.Value IsNot Nothing AndAlso cell.Value.ToString() = "Cour Collectif" Then
-                    cell.Style.BackColor = Color.Yellow
+                    cell.Style.BackColor = Color.Beige
                     cell.Style.ForeColor = Color.Black
                 End If
             Next
@@ -189,14 +189,14 @@ Public Class Form_activité_sportif
 
     ' ✅ Bouton Cour Stretching
     Private Sub Btnstretching_Click(sender As Object, e As EventArgs) Handles Btnstretching.Click
-        ResetYellowCells()
+        ResetBeigeCells()
         For i As Integer = 0 To DataGridView1.RowCount - 1
             For j As Integer = 0 To DataGridView1.ColumnCount - 1
                 Dim cell = DataGridView1.Rows(i).Cells(j)
 
                 ' Vérifier si la cellule contient "Cour MMA"
                 If cell.Value IsNot Nothing AndAlso cell.Value.ToString() = "Cour Stretching" Then
-                    cell.Style.BackColor = Color.Yellow
+                    cell.Style.BackColor = Color.Beige
                     cell.Style.ForeColor = Color.Black
                 End If
             Next
@@ -205,14 +205,14 @@ Public Class Form_activité_sportif
 
     ' ✅ Bouton Cour Stretching
     Private Sub Btnyoga_Click(sender As Object, e As EventArgs) Handles Btnyoga.Click
-        ResetYellowCells()
+        ResetBeigeCells()
         For i As Integer = 0 To DataGridView1.RowCount - 1
             For j As Integer = 0 To DataGridView1.ColumnCount - 1
                 Dim cell = DataGridView1.Rows(i).Cells(j)
 
                 ' Vérifier si la cellule contient "Cour MMA"
                 If cell.Value IsNot Nothing AndAlso cell.Value.ToString() = "Cour Yoga" Then
-                    cell.Style.BackColor = Color.Yellow
+                    cell.Style.BackColor = Color.Beige
                     cell.Style.ForeColor = Color.Black
                 End If
             Next
@@ -220,44 +220,44 @@ Public Class Form_activité_sportif
     End Sub
     ' ✅ Bouton Cour Renforcement
     Private Sub Btnrenforcement_Click(sender As Object, e As EventArgs) Handles Btnrenforcement.Click
-        ResetYellowCells()
+        ResetBeigeCells()
         For i As Integer = 0 To DataGridView1.RowCount - 1
             For j As Integer = 0 To DataGridView1.ColumnCount - 1
                 Dim cell = DataGridView1.Rows(i).Cells(j)
 
                 ' Vérifier si la cellule contient "Cour MMA"
                 If cell.Value IsNot Nothing AndAlso cell.Value.ToString() = "Cour Renforcement" Then
-                    cell.Style.BackColor = Color.Yellow
+                    cell.Style.BackColor = Color.Beige
                     cell.Style.ForeColor = Color.Black
                 End If
             Next
         Next
     End Sub
-    ' ✅ Bouton Cour Danse(femme unique)
+    ' Bouton Cour Danse(femme unique)
     Private Sub Btncfemme_Click(sender As Object, e As EventArgs) Handles Btncfemme.Click
-        ResetYellowCells()
+        ResetBeigeCells()
         For i As Integer = 0 To DataGridView1.RowCount - 1
             For j As Integer = 0 To DataGridView1.ColumnCount - 1
                 Dim cell = DataGridView1.Rows(i).Cells(j)
 
                 ' Vérifier si la cellule contient "Cour MMA"
                 If cell.Value IsNot Nothing AndAlso cell.Value.ToString() = "Cour Dance (femme unique)" Then
-                    cell.Style.BackColor = Color.Yellow
+                    cell.Style.BackColor = Color.Beige
                     cell.Style.ForeColor = Color.Black
                 End If
             Next
         Next
     End Sub
-    ' ✅ Bouton Cour Cardio
+    '  Bouton Cour Cardio
     Private Sub Btncardio_Click(sender As Object, e As EventArgs) Handles Btncardio.Click
-        ResetYellowCells()
+        ResetBeigeCells()
         For i As Integer = 0 To DataGridView1.RowCount - 1
             For j As Integer = 0 To DataGridView1.ColumnCount - 1
                 Dim cell = DataGridView1.Rows(i).Cells(j)
 
                 ' Vérifier si la cellule contient "Cour MMA"
                 If cell.Value IsNot Nothing AndAlso cell.Value.ToString() = "Cour Cardio" Then
-                    cell.Style.BackColor = Color.Yellow
+                    cell.Style.BackColor = Color.Beige
                     cell.Style.ForeColor = Color.Black
                 End If
             Next
@@ -266,7 +266,7 @@ Public Class Form_activité_sportif
 
 
 
-    ' ✅ Bouton Retour
+    '  Bouton Retour
     Private Sub BtnRetour_Click(sender As Object, e As EventArgs) Handles BtnRetour.Click
         Dim menu As New acceuil
         menu.Show()

@@ -22,6 +22,7 @@ Partial Class acceuil
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
+        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(acceuil))
         FolderBrowserDialog1 = New FolderBrowserDialog()
         Label1 = New Label()
         BtnAbonnes = New Button()
@@ -34,74 +35,82 @@ Partial Class acceuil
         ' 
         ' Label1
         ' 
+        Label1.BackColor = Color.Transparent
         Label1.Font = New Font("Segoe UI", 24F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Label1.Location = New Point(61, 35)
+        Label1.Location = New Point(983, 63)
         Label1.Name = "Label1"
-        Label1.Size = New Size(522, 52)
+        Label1.Size = New Size(461, 52)
         Label1.TabIndex = 0
         Label1.Text = "Menu Principal - Salle de Sport"
         ' 
         ' BtnAbonnes
         ' 
-        BtnAbonnes.Location = New Point(103, 111)
+        BtnAbonnes.BackColor = Color.FromArgb(CByte(255), CByte(224), CByte(192))
+        BtnAbonnes.Location = New Point(1052, 151)
         BtnAbonnes.Name = "BtnAbonnes"
         BtnAbonnes.Size = New Size(363, 42)
         BtnAbonnes.TabIndex = 1
         BtnAbonnes.Text = "Gestion des Abonnés"
-        BtnAbonnes.UseVisualStyleBackColor = True
+        BtnAbonnes.UseVisualStyleBackColor = False
         ' 
         ' BtnPersonnel
         ' 
-        BtnPersonnel.Location = New Point(103, 174)
+        BtnPersonnel.BackColor = Color.FromArgb(CByte(255), CByte(224), CByte(192))
+        BtnPersonnel.Location = New Point(1052, 199)
         BtnPersonnel.Name = "BtnPersonnel"
         BtnPersonnel.Size = New Size(363, 43)
         BtnPersonnel.TabIndex = 2
         BtnPersonnel.Text = "Gestion du Personnel"
-        BtnPersonnel.UseVisualStyleBackColor = True
+        BtnPersonnel.UseVisualStyleBackColor = False
         ' 
         ' BtnActivites
         ' 
-        BtnActivites.Location = New Point(103, 234)
+        BtnActivites.BackColor = Color.FromArgb(CByte(255), CByte(224), CByte(192))
+        BtnActivites.Location = New Point(1052, 248)
         BtnActivites.Name = "BtnActivites"
         BtnActivites.Size = New Size(363, 39)
         BtnActivites.TabIndex = 3
         BtnActivites.Text = "Activités Sportives"
-        BtnActivites.UseVisualStyleBackColor = True
+        BtnActivites.UseVisualStyleBackColor = False
         ' 
         ' BtnPlannings
         ' 
-        BtnPlannings.Location = New Point(103, 286)
+        BtnPlannings.BackColor = Color.FromArgb(CByte(255), CByte(224), CByte(192))
+        BtnPlannings.Location = New Point(1052, 293)
         BtnPlannings.Name = "BtnPlannings"
         BtnPlannings.Size = New Size(363, 43)
         BtnPlannings.TabIndex = 4
         BtnPlannings.Text = "Gestion des Plannings"
-        BtnPlannings.UseVisualStyleBackColor = True
+        BtnPlannings.UseVisualStyleBackColor = False
         ' 
         ' BtnPaiements
         ' 
-        BtnPaiements.Location = New Point(103, 346)
+        BtnPaiements.BackColor = Color.FromArgb(CByte(255), CByte(224), CByte(192))
+        BtnPaiements.Location = New Point(1052, 342)
         BtnPaiements.Name = "BtnPaiements"
         BtnPaiements.Size = New Size(363, 45)
         BtnPaiements.TabIndex = 5
         BtnPaiements.Text = "Abonnements & Paiements"
-        BtnPaiements.UseVisualStyleBackColor = True
+        BtnPaiements.UseVisualStyleBackColor = False
         ' 
         ' BtnQuitter
         ' 
-        BtnQuitter.Location = New Point(39, 449)
+        BtnQuitter.BackColor = Color.FromArgb(CByte(255), CByte(224), CByte(192))
+        BtnQuitter.Location = New Point(1052, 404)
         BtnQuitter.Name = "BtnQuitter"
-        BtnQuitter.Size = New Size(544, 58)
+        BtnQuitter.Size = New Size(363, 46)
         BtnQuitter.TabIndex = 6
         BtnQuitter.Text = "Quitter"
-        BtnQuitter.UseVisualStyleBackColor = True
+        BtnQuitter.UseVisualStyleBackColor = False
         ' 
         ' acceuil
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         BackColor = SystemColors.ButtonFace
+        BackgroundImage = CType(resources.GetObject("$this.BackgroundImage"), Image)
         BackgroundImageLayout = ImageLayout.Stretch
-        ClientSize = New Size(610, 531)
+        ClientSize = New Size(1801, 805)
         Controls.Add(BtnQuitter)
         Controls.Add(BtnPaiements)
         Controls.Add(BtnPlannings)
@@ -109,6 +118,7 @@ Partial Class acceuil
         Controls.Add(BtnPersonnel)
         Controls.Add(BtnAbonnes)
         Controls.Add(Label1)
+        DoubleBuffered = True
         Name = "acceuil"
         Text = "acceuil"
         ResumeLayout(False)
