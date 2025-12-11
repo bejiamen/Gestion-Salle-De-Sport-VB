@@ -48,31 +48,45 @@ Public Class Gestion_Planning
         menu.Show()
         Me.Hide()
     End Sub
-
-    Private Sub BtnModifier_Click(sender As Object, e As EventArgs) Handles BtnModifier.Click
-
-
-        Dim currentCin = DataGridView1.SelectedRows(0).Cells("Cin").Value.ToString()
-        Dim currentEmail = DataGridView1.SelectedRows(0).Cells("adresse").Value.ToString()
-        Dim currentTel = DataGridView1.SelectedRows(0).Cells("Tel").Value.ToString()
-
-
-
-        Dim index = DataGridView1.SelectedRows(0).Index
-        DataGridView1.Rows(index).SetValues(TxtNom.Text, TxtPrenom.Text, TxtDateNaissance.Text, TxtCin.Text, TxtAdresse.Text, TxtTel.Text, Txtsex.Text)
-
+    Private Sub SauvegarderPlanningDansFichier()
         Dim lignes As New List(Of String)
         For Each row As DataGridViewRow In DataGridView1.Rows
-            If Not row.IsNewRow Then
-                lignes.Add(String.Join(";", row.Cells.Cast(Of DataGridViewCell).Select(Function(c) c.Value?.ToString())))
-            End If
+            Dim ligne As String = ""
+            For Each cell As DataGridViewCell In row.Cells
+                ligne &= cell.Value.ToString() & ";"
+            Next
+            lignes.Add(ligne.TrimEnd(";"c))
         Next
-        System.IO.File.WriteAllLines("planning.txt", lignes)
-
-        ResultatLabel.Text = "Cour modifié avec succès."
-        ResultatLabel.ForeColor = Color.Green
-
-
+        File.WriteAllLines("planning.txt", lignes)
     End Sub
+
+
+    Private Sub btnModifier_Click(sender As Object, e As EventArgs) Handles BtnModifier.Click
+        ' Vérifier qu'une cellule est sélectionnée
+        If DataGridView1.CurrentCell Is Nothing Then
+            MessageBox.Show("Veuillez sélectionner une cellule contenant un cours à modifier.")
+            Exit Sub
+        End If
+
+        ' Récupérer la cellule sélectionnée
+        Dim cell As DataGridViewCell = DataGridView1.CurrentCell
+
+        ' Vérifier que la cellule n'est pas vide ou fermée
+        If cell.Value Is Nothing OrElse cell.Value.ToString().ToLower().Contains("fermer") Then
+            MessageBox.Show("Impossible de modifier cette cellule.")
+            Exit Sub
+        End If
+
+        ' Demander confirmation
+        If MessageBox.Show("Confirmer la modification du cours ?", "Modifier", MessageBoxButtons.YesNo) = DialogResult.Yes Then
+            ' Modifier le nom du cours
+            cell.Value = txtCours.Text
+
+            ' Mettre à jour le fichier si nécessaire
+            SauvegarderPlanningDansFichier()
+            MessageBox.Show("Cours modifié avec succès.")
+        End If
+    End Sub
+
 
 End Class

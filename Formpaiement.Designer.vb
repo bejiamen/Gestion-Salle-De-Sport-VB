@@ -68,6 +68,7 @@ Partial Class Formpaiement
         ' 
         ' Label1
         ' 
+        Label1.BackColor = Color.LightBlue
         Label1.Location = New Point(94, 143)
         Label1.Name = "Label1"
         Label1.Size = New Size(76, 24)
@@ -76,6 +77,7 @@ Partial Class Formpaiement
         ' 
         ' txtCIN
         ' 
+        txtCIN.BackColor = Color.LightBlue
         txtCIN.Location = New Point(176, 144)
         txtCIN.Name = "txtCIN"
         txtCIN.Size = New Size(132, 23)
@@ -84,90 +86,98 @@ Partial Class Formpaiement
         ' chkDanse
         ' 
         chkDanse.AutoSize = True
+        chkDanse.BackColor = Color.Transparent
         chkDanse.Location = New Point(176, 227)
         chkDanse.Name = "chkDanse"
         chkDanse.Size = New Size(58, 19)
         chkDanse.TabIndex = 2
         chkDanse.Text = "Danse"
-        chkDanse.UseVisualStyleBackColor = True
+        chkDanse.UseVisualStyleBackColor = False
         ' 
         ' chkMusculation
         ' 
         chkMusculation.AutoSize = True
+        chkMusculation.BackColor = Color.Transparent
         chkMusculation.Location = New Point(176, 273)
         chkMusculation.Name = "chkMusculation"
         chkMusculation.Size = New Size(92, 19)
         chkMusculation.TabIndex = 3
         chkMusculation.Text = "Musculation"
-        chkMusculation.UseVisualStyleBackColor = True
+        chkMusculation.UseVisualStyleBackColor = False
         ' 
         ' chkCardio
         ' 
         chkCardio.AutoSize = True
+        chkCardio.BackColor = Color.Transparent
         chkCardio.Location = New Point(176, 318)
         chkCardio.Name = "chkCardio"
         chkCardio.Size = New Size(61, 19)
         chkCardio.TabIndex = 4
         chkCardio.Text = "Cardio"
-        chkCardio.UseVisualStyleBackColor = True
+        chkCardio.UseVisualStyleBackColor = False
         ' 
         ' rdbMensuel
         ' 
         rdbMensuel.AutoSize = True
+        rdbMensuel.BackColor = Color.Transparent
         rdbMensuel.Location = New Point(176, 370)
         rdbMensuel.Name = "rdbMensuel"
         rdbMensuel.Size = New Size(73, 19)
         rdbMensuel.TabIndex = 5
         rdbMensuel.TabStop = True
         rdbMensuel.Text = " Mensuel"
-        rdbMensuel.UseVisualStyleBackColor = True
+        rdbMensuel.UseVisualStyleBackColor = False
         ' 
         ' rdb3Mois
         ' 
         rdb3Mois.AutoSize = True
+        rdb3Mois.BackColor = Color.Transparent
         rdb3Mois.Location = New Point(176, 416)
         rdb3Mois.Name = "rdb3Mois"
         rdb3Mois.Size = New Size(57, 19)
         rdb3Mois.TabIndex = 6
         rdb3Mois.TabStop = True
         rdb3Mois.Text = "3Mois"
-        rdb3Mois.UseVisualStyleBackColor = True
+        rdb3Mois.UseVisualStyleBackColor = False
         ' 
         ' rdbAn
         ' 
         rdbAn.AutoSize = True
+        rdbAn.BackColor = Color.Transparent
         rdbAn.Location = New Point(176, 502)
         rdbAn.Name = "rdbAn"
         rdbAn.Size = New Size(51, 19)
         rdbAn.TabIndex = 7
         rdbAn.TabStop = True
         rdbAn.Text = "1 AN"
-        rdbAn.UseVisualStyleBackColor = True
+        rdbAn.UseVisualStyleBackColor = False
         ' 
         ' rdb6Mois
         ' 
         rdb6Mois.AutoSize = True
+        rdb6Mois.BackColor = Color.Transparent
         rdb6Mois.Location = New Point(176, 461)
         rdb6Mois.Name = "rdb6Mois"
         rdb6Mois.Size = New Size(57, 19)
         rdb6Mois.TabIndex = 8
         rdb6Mois.TabStop = True
         rdb6Mois.Text = "6Mois"
-        rdb6Mois.UseVisualStyleBackColor = True
+        rdb6Mois.UseVisualStyleBackColor = False
         ' 
         ' btnValider
         ' 
+        btnValider.BackColor = Color.LightBlue
         btnValider.Location = New Point(259, 547)
         btnValider.Name = "btnValider"
         btnValider.Size = New Size(75, 23)
         btnValider.TabIndex = 9
         btnValider.Text = "Valider"
-        btnValider.UseVisualStyleBackColor = True
+        btnValider.UseVisualStyleBackColor = False
         ' 
         ' Label3
         ' 
-        Label3.AutoSize = True
-        Label3.Location = New Point(395, 344)
+        Label3.BackColor = Color.Transparent
+        Label3.Location = New Point(624, 379)
         Label3.Name = "Label3"
         Label3.Size = New Size(69, 15)
         Label3.TabIndex = 11
@@ -175,8 +185,8 @@ Partial Class Formpaiement
         ' 
         ' Label4
         ' 
-        Label4.AutoSize = True
-        Label4.Location = New Point(395, 443)
+        Label4.BackColor = Color.Transparent
+        Label4.Location = New Point(624, 475)
         Label4.Name = "Label4"
         Label4.Size = New Size(53, 15)
         Label4.TabIndex = 12
@@ -184,47 +194,53 @@ Partial Class Formpaiement
         ' 
         ' Label5
         ' 
-        Label5.Location = New Point(515, 37)
+        Label5.BackColor = Color.Transparent
+        Label5.Location = New Point(279, 23)
         Label5.Name = "Label5"
-        Label5.Size = New Size(270, 38)
+        Label5.Size = New Size(404, 38)
         Label5.TabIndex = 13
         Label5.Text = "GESTION DES ABONNEMENT "
+        Label5.TextAlign = ContentAlignment.TopCenter
         ' 
         ' lblDateDebut
         ' 
+        lblDateDebut.BackColor = Color.LightBlue
         lblDateDebut.BorderStyle = BorderStyle.Fixed3D
-        lblDateDebut.Location = New Point(515, 343)
+        lblDateDebut.Location = New Point(744, 371)
         lblDateDebut.Name = "lblDateDebut"
         lblDateDebut.Size = New Size(214, 23)
         lblDateDebut.TabIndex = 14
         ' 
         ' lblDateFin
         ' 
+        lblDateFin.BackColor = Color.LightBlue
         lblDateFin.BorderStyle = BorderStyle.Fixed3D
-        lblDateFin.Location = New Point(515, 429)
+        lblDateFin.Location = New Point(744, 461)
         lblDateFin.Name = "lblDateFin"
         lblDateFin.Size = New Size(214, 29)
         lblDateFin.TabIndex = 15
         ' 
         ' Label2
         ' 
-        Label2.AutoSize = True
-        Label2.Location = New Point(395, 253)
+        Label2.BackColor = Color.Transparent
+        Label2.Location = New Point(624, 307)
         Label2.Name = "Label2"
-        Label2.Size = New Size(39, 15)
+        Label2.Size = New Size(88, 30)
         Label2.TabIndex = 16
         Label2.Text = "Total :"
         ' 
         ' lblTotal
         ' 
+        lblTotal.BackColor = Color.LightBlue
         lblTotal.BorderStyle = BorderStyle.Fixed3D
-        lblTotal.Location = New Point(515, 252)
+        lblTotal.Location = New Point(744, 292)
         lblTotal.Name = "lblTotal"
         lblTotal.Size = New Size(147, 31)
         lblTotal.TabIndex = 17
         ' 
         ' Panel1
         ' 
+        Panel1.BackColor = Color.LightBlue
         Panel1.BorderStyle = BorderStyle.Fixed3D
         Panel1.Controls.Add(Label11)
         Panel1.Controls.Add(Label25)
@@ -247,7 +263,7 @@ Partial Class Formpaiement
         Panel1.Controls.Add(Label8)
         Panel1.Controls.Add(Label7)
         Panel1.Controls.Add(Label6)
-        Panel1.Location = New Point(803, 73)
+        Panel1.Location = New Point(1096, 73)
         Panel1.Name = "Panel1"
         Panel1.Size = New Size(305, 448)
         Panel1.TabIndex = 18
@@ -443,7 +459,7 @@ Partial Class Formpaiement
         ' BtnRetour
         ' 
         BtnRetour.Image = CType(resources.GetObject("BtnRetour.Image"), Image)
-        BtnRetour.Location = New Point(941, 547)
+        BtnRetour.Location = New Point(1429, 707)
         BtnRetour.Name = "BtnRetour"
         BtnRetour.Size = New Size(136, 66)
         BtnRetour.TabIndex = 19
@@ -454,7 +470,9 @@ Partial Class Formpaiement
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(1190, 635)
+        BackgroundImage = My.Resources.Resources.paiement
+        BackgroundImageLayout = ImageLayout.Stretch
+        ClientSize = New Size(1622, 805)
         Controls.Add(BtnRetour)
         Controls.Add(Panel1)
         Controls.Add(lblTotal)

@@ -26,6 +26,7 @@ Partial Class Gestion_Planning
         DataGridView1 = New DataGridView()
         BtnRetour = New Button()
         BtnModifier = New Button()
+        txtCours = New TextBox()
         CType(DataGridView1, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
         ' 
@@ -37,12 +38,12 @@ Partial Class Gestion_Planning
         DataGridView1.AllowUserToResizeRows = False
         DataGridView1.BackgroundColor = Color.SeaShell
         DataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        DataGridView1.Location = New Point(12, 12)
+        DataGridView1.Location = New Point(386, 57)
         DataGridView1.MultiSelect = False
         DataGridView1.Name = "DataGridView1"
         DataGridView1.ReadOnly = True
         DataGridView1.SelectionMode = DataGridViewSelectionMode.CellSelect
-        DataGridView1.Size = New Size(759, 244)
+        DataGridView1.Size = New Size(747, 232)
         DataGridView1.TabIndex = 23
         ' 
         ' BtnRetour
@@ -58,13 +59,20 @@ Partial Class Gestion_Planning
         ' BtnModifier
         ' 
         BtnModifier.BackColor = Color.SeaShell
-        BtnModifier.Location = New Point(82, 362)
+        BtnModifier.Location = New Point(710, 350)
         BtnModifier.Name = "BtnModifier"
         BtnModifier.Size = New Size(150, 50)
         BtnModifier.TabIndex = 26
         BtnModifier.Text = "Modifier"
         BtnModifier.TextImageRelation = TextImageRelation.ImageBeforeText
         BtnModifier.UseVisualStyleBackColor = False
+        ' 
+        ' txtCours
+        ' 
+        txtCours.Location = New Point(944, 365)
+        txtCours.Name = "txtCours"
+        txtCours.Size = New Size(161, 23)
+        txtCours.TabIndex = 27
         ' 
         ' Gestion_Planning
         ' 
@@ -73,6 +81,7 @@ Partial Class Gestion_Planning
         BackgroundImage = My.Resources.Resources.planing
         BackgroundImageLayout = ImageLayout.Stretch
         ClientSize = New Size(1587, 787)
+        Controls.Add(txtCours)
         Controls.Add(BtnModifier)
         Controls.Add(BtnRetour)
         Controls.Add(DataGridView1)
@@ -80,10 +89,12 @@ Partial Class Gestion_Planning
         Text = "Gestion_Planning"
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
+        PerformLayout()
     End Sub
 
 
     Friend WithEvents DataGridView1 As DataGridView
     Friend WithEvents BtnRetour As Button
     Friend WithEvents BtnModifier As Button
+    Friend WithEvents txtCours As TextBox
 End Class
