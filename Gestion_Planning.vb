@@ -8,6 +8,10 @@ Public Class Gestion_Planning
 
     ' ✅ afin de realiser le planning horraire du salle de sport
     Private Sub Form_activité_sportif_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        If Not System.IO.File.Exists("planning.txt") Then
+            System.IO.File.Create("planning.txt").Close()
+        End If
+
         ' Colonnes = jours de la semaine
         Dim jours() As String = {"Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi", "Dimanche"}
         For Each jour As String In jours
@@ -23,7 +27,7 @@ Public Class Gestion_Planning
         ChargerPlanning()
     End Sub
     Private Sub ChargerPlanning()
-        Dim filePath As String = Application.StartupPath & "\planning.txt"
+        Dim filePath As String = Application.StartupPath & "planning.txt"
         Dim lines() As String = File.ReadAllLines(filePath, Encoding.UTF8)
 
         ' Loop through each line (each time slot)
@@ -38,14 +42,11 @@ Public Class Gestion_Planning
             Next
         Next
     End Sub
-
-
-    ' Bouton Retour
+    ' ✅ Bouton Retour
     Private Sub BtnRetour_Click(sender As Object, e As EventArgs) Handles BtnRetour.Click
         Dim menu As New acceuil()
         menu.Show()
         Me.Hide()
     End Sub
-
 
 End Class

@@ -23,21 +23,11 @@ Partial Class Gestion_Planning
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Gestion_Planning))
-        BtnRetour = New Button()
         DataGridView1 = New DataGridView()
         Button1 = New Button()
+        BtnRetour = New Button()
         CType(DataGridView1, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
-        ' 
-        ' BtnRetour
-        ' 
-        BtnRetour.Image = CType(resources.GetObject("BtnRetour.Image"), Image)
-        BtnRetour.Location = New Point(635, 362)
-        BtnRetour.Name = "BtnRetour"
-        BtnRetour.Size = New Size(136, 66)
-        BtnRetour.TabIndex = 22
-        BtnRetour.Text = "Button1"
-        BtnRetour.UseVisualStyleBackColor = True
         ' 
         ' DataGridView1
         ' 
@@ -64,21 +54,32 @@ Partial Class Gestion_Planning
         Button1.Text = "Button1"
         Button1.UseVisualStyleBackColor = True
         ' 
+        ' BtnRetour
+        ' 
+        BtnRetour.Image = CType(resources.GetObject("BtnRetour.Image"), Image)
+        BtnRetour.Location = New Point(599, 332)
+        BtnRetour.Name = "BtnRetour"
+        BtnRetour.Size = New Size(136, 66)
+        BtnRetour.TabIndex = 25
+        BtnRetour.Text = "Button1"
+        BtnRetour.UseVisualStyleBackColor = True
+        ' 
         ' Gestion_Planning
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(800, 450)
+        Controls.Add(BtnRetour)
         Controls.Add(Button1)
         Controls.Add(DataGridView1)
-        Controls.Add(BtnRetour)
         Name = "Gestion_Planning"
         Text = "Gestion_Planning"
         CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
     End Sub
 
-    Friend WithEvents BtnRetour As Button
+
     Friend WithEvents DataGridView1 As DataGridView
     Friend WithEvents Button1 As Button
+    Friend WithEvents BtnRetour As Button
 End Class
