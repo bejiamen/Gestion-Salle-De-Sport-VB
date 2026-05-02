@@ -27,6 +27,7 @@ Partial Class Gestion_Planning
         BtnRetour = New Button()
         BtnModifier = New Button()
         txtCours = New TextBox()
+        Label1 = New Label()
         CType(DataGridView1, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
         ' 
@@ -38,20 +39,20 @@ Partial Class Gestion_Planning
         DataGridView1.AllowUserToResizeRows = False
         DataGridView1.BackgroundColor = Color.SeaShell
         DataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        DataGridView1.Location = New Point(386, 57)
+        DataGridView1.Location = New Point(340, 184)
         DataGridView1.MultiSelect = False
         DataGridView1.Name = "DataGridView1"
         DataGridView1.ReadOnly = True
         DataGridView1.SelectionMode = DataGridViewSelectionMode.CellSelect
-        DataGridView1.Size = New Size(747, 232)
+        DataGridView1.Size = New Size(799, 271)
         DataGridView1.TabIndex = 23
         ' 
         ' BtnRetour
         ' 
         BtnRetour.Image = CType(resources.GetObject("BtnRetour.Image"), Image)
-        BtnRetour.Location = New Point(1266, 728)
+        BtnRetour.Location = New Point(1640, 796)
         BtnRetour.Name = "BtnRetour"
-        BtnRetour.Size = New Size(164, 58)
+        BtnRetour.Size = New Size(140, 46)
         BtnRetour.TabIndex = 25
         BtnRetour.Text = "Button1"
         BtnRetour.UseVisualStyleBackColor = True
@@ -59,7 +60,7 @@ Partial Class Gestion_Planning
         ' BtnModifier
         ' 
         BtnModifier.BackColor = Color.SeaShell
-        BtnModifier.Location = New Point(710, 350)
+        BtnModifier.Location = New Point(687, 563)
         BtnModifier.Name = "BtnModifier"
         BtnModifier.Size = New Size(150, 50)
         BtnModifier.TabIndex = 26
@@ -69,10 +70,22 @@ Partial Class Gestion_Planning
         ' 
         ' txtCours
         ' 
-        txtCours.Location = New Point(944, 365)
+        txtCours.BackColor = Color.OldLace
+        txtCours.Location = New Point(644, 497)
         txtCours.Name = "txtCours"
-        txtCours.Size = New Size(161, 23)
+        txtCours.Size = New Size(239, 23)
         txtCours.TabIndex = 27
+        ' 
+        ' Label1
+        ' 
+        Label1.AutoSize = True
+        Label1.BackColor = Color.Transparent
+        Label1.Location = New Point(701, 96)
+        Label1.Name = "Label1"
+        Label1.Size = New Size(120, 15)
+        Label1.TabIndex = 28
+        Label1.Text = "GESTION  PLANNING"
+        Label1.TextAlign = ContentAlignment.TopCenter
         ' 
         ' Gestion_Planning
         ' 
@@ -80,7 +93,8 @@ Partial Class Gestion_Planning
         AutoScaleMode = AutoScaleMode.Font
         BackgroundImage = My.Resources.Resources.planing
         BackgroundImageLayout = ImageLayout.Stretch
-        ClientSize = New Size(1587, 787)
+        ClientSize = New Size(1831, 854)
+        Controls.Add(Label1)
         Controls.Add(txtCours)
         Controls.Add(BtnModifier)
         Controls.Add(BtnRetour)
@@ -97,4 +111,5 @@ Partial Class Gestion_Planning
     Friend WithEvents BtnRetour As Button
     Friend WithEvents BtnModifier As Button
     Friend WithEvents txtCours As TextBox
+    Friend WithEvents Label1 As Label
 End Class

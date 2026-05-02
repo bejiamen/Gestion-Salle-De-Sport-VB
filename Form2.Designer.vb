@@ -204,11 +204,11 @@ Partial Class FormAbonnés
         DgvAbonnes.BackgroundColor = Color.SeaShell
         DgvAbonnes.ClipboardCopyMode = DataGridViewClipboardCopyMode.Disable
         DgvAbonnes.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        DgvAbonnes.Location = New Point(628, 135)
+        DgvAbonnes.Location = New Point(561, 167)
         DgvAbonnes.Name = "DgvAbonnes"
         DgvAbonnes.ReadOnly = True
         DgvAbonnes.SelectionMode = DataGridViewSelectionMode.FullRowSelect
-        DgvAbonnes.Size = New Size(1090, 258)
+        DgvAbonnes.Size = New Size(752, 258)
         DgvAbonnes.TabIndex = 18
         ' 
         ' Txtsex
@@ -231,9 +231,9 @@ Partial Class FormAbonnés
         ' BtnRetour
         ' 
         BtnRetour.Image = CType(resources.GetObject("BtnRetour.Image"), Image)
-        BtnRetour.Location = New Point(1229, 648)
+        BtnRetour.Location = New Point(1645, 785)
         BtnRetour.Name = "BtnRetour"
-        BtnRetour.Size = New Size(136, 66)
+        BtnRetour.Size = New Size(125, 53)
         BtnRetour.TabIndex = 21
         BtnRetour.Text = "Button1"
         BtnRetour.UseVisualStyleBackColor = True
@@ -243,6 +243,7 @@ Partial Class FormAbonnés
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         BackgroundImage = My.Resources.Resources.backabonne
+        BackgroundImageLayout = ImageLayout.Stretch
         ClientSize = New Size(1782, 908)
         Controls.Add(BtnRetour)
         Controls.Add(Label7)

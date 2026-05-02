@@ -50,7 +50,7 @@ Partial Class Form_activité_sportif
         DataGridView1.Name = "DataGridView1"
         DataGridView1.ReadOnly = True
         DataGridView1.SelectionMode = DataGridViewSelectionMode.CellSelect
-        DataGridView1.Size = New Size(794, 244)
+        DataGridView1.Size = New Size(809, 244)
         DataGridView1.TabIndex = 1
         ' 
         ' Btnrenforcement
@@ -58,7 +58,7 @@ Partial Class Form_activité_sportif
         Btnrenforcement.BackColor = Color.FromArgb(CByte(255), CByte(224), CByte(192))
         Btnrenforcement.ForeColor = SystemColors.ControlText
         Btnrenforcement.ImageAlign = ContentAlignment.BottomLeft
-        Btnrenforcement.Location = New Point(860, 423)
+        Btnrenforcement.Location = New Point(880, 421)
         Btnrenforcement.Name = "Btnrenforcement"
         Btnrenforcement.Size = New Size(119, 56)
         Btnrenforcement.TabIndex = 17
@@ -70,7 +70,7 @@ Partial Class Form_activité_sportif
         Btnccollectifs.BackColor = Color.FromArgb(CByte(255), CByte(224), CByte(192))
         Btnccollectifs.ForeColor = SystemColors.ControlText
         Btnccollectifs.ImageAlign = ContentAlignment.BottomLeft
-        Btnccollectifs.Location = New Point(526, 422)
+        Btnccollectifs.Location = New Point(560, 421)
         Btnccollectifs.Name = "Btnccollectifs"
         Btnccollectifs.Size = New Size(119, 56)
         Btnccollectifs.TabIndex = 18
@@ -118,7 +118,7 @@ Partial Class Form_activité_sportif
         Btnstretching.BackColor = Color.FromArgb(CByte(255), CByte(224), CByte(192))
         Btnstretching.ForeColor = SystemColors.ControlText
         Btnstretching.ImageAlign = ContentAlignment.BottomLeft
-        Btnstretching.Location = New Point(698, 423)
+        Btnstretching.Location = New Point(727, 422)
         Btnstretching.Name = "Btnstretching"
         Btnstretching.Size = New Size(119, 56)
         Btnstretching.TabIndex = 22
@@ -130,7 +130,7 @@ Partial Class Form_activité_sportif
         Btnyoga.BackColor = Color.FromArgb(CByte(255), CByte(224), CByte(192))
         Btnyoga.ForeColor = SystemColors.ControlText
         Btnyoga.ImageAlign = ContentAlignment.BottomLeft
-        Btnyoga.Location = New Point(1019, 423)
+        Btnyoga.Location = New Point(1035, 421)
         Btnyoga.Name = "Btnyoga"
         Btnyoga.Size = New Size(119, 56)
         Btnyoga.TabIndex = 23
@@ -162,9 +162,9 @@ Partial Class Form_activité_sportif
         ' BtnRetour
         ' 
         BtnRetour.Image = CType(resources.GetObject("BtnRetour.Image"), Image)
-        BtnRetour.Location = New Point(1188, 694)
+        BtnRetour.Location = New Point(1705, 786)
         BtnRetour.Name = "BtnRetour"
-        BtnRetour.Size = New Size(135, 66)
+        BtnRetour.Size = New Size(127, 44)
         BtnRetour.TabIndex = 26
         BtnRetour.Text = "Button1"
         BtnRetour.UseVisualStyleBackColor = True
@@ -175,7 +175,7 @@ Partial Class Form_activité_sportif
         AutoScaleMode = AutoScaleMode.Font
         BackgroundImage = My.Resources.Resources.planing
         BackgroundImageLayout = ImageLayout.Stretch
-        ClientSize = New Size(1357, 814)
+        ClientSize = New Size(1764, 814)
         Controls.Add(BtnRetour)
         Controls.Add(Label1)
         Controls.Add(Btncrossfit)

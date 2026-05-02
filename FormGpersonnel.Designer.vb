@@ -56,7 +56,7 @@ Partial Class GestionMembres
         ' Label1
         ' 
         Label1.BackColor = Color.Transparent
-        Label1.Location = New Point(519, 23)
+        Label1.Location = New Point(491, 21)
         Label1.Name = "Label1"
         Label1.Size = New Size(756, 32)
         Label1.TabIndex = 0
@@ -66,8 +66,8 @@ Partial Class GestionMembres
         ' CheckBoxAjout
         ' 
         CheckBoxAjout.BackColor = Color.Transparent
-        CheckBoxAjout.ForeColor = SystemColors.ControlText
-        CheckBoxAjout.Location = New Point(205, 552)
+        CheckBoxAjout.ForeColor = SystemColors.Control
+        CheckBoxAjout.Location = New Point(306, 541)
         CheckBoxAjout.Name = "CheckBoxAjout"
         CheckBoxAjout.Size = New Size(134, 50)
         CheckBoxAjout.TabIndex = 1
@@ -76,35 +76,35 @@ Partial Class GestionMembres
         ' 
         ' Label2
         ' 
-        Label2.BackColor = Color.SeaShell
-        Label2.Location = New Point(287, 145)
+        Label2.BackColor = Color.Transparent
+        Label2.Location = New Point(287, 136)
         Label2.Name = "Label2"
-        Label2.Size = New Size(110, 31)
+        Label2.Size = New Size(110, 24)
         Label2.TabIndex = 2
         Label2.Text = "RECHERCHER PAR :"
         ' 
         ' Label3
         ' 
-        Label3.BackColor = Color.SeaShell
-        Label3.Location = New Point(449, 174)
+        Label3.BackColor = Color.Transparent
+        Label3.Location = New Point(449, 165)
         Label3.Name = "Label3"
-        Label3.Size = New Size(90, 20)
+        Label3.Size = New Size(90, 13)
         Label3.TabIndex = 3
         Label3.Text = "PRENOM"
         ' 
         ' Label4
         ' 
-        Label4.BackColor = Color.SeaShell
-        Label4.Location = New Point(449, 109)
+        Label4.BackColor = Color.Transparent
+        Label4.Location = New Point(449, 100)
         Label4.Name = "Label4"
-        Label4.Size = New Size(90, 24)
+        Label4.Size = New Size(90, 17)
         Label4.TabIndex = 4
         Label4.Text = "NOM"
         ' 
         ' TxtRechercheNom
         ' 
         TxtRechercheNom.BackColor = Color.SeaShell
-        TxtRechercheNom.Location = New Point(558, 106)
+        TxtRechercheNom.Location = New Point(519, 100)
         TxtRechercheNom.Name = "TxtRechercheNom"
         TxtRechercheNom.Size = New Size(100, 23)
         TxtRechercheNom.TabIndex = 5
@@ -112,24 +112,24 @@ Partial Class GestionMembres
         ' TxtRecherchePrenom
         ' 
         TxtRecherchePrenom.BackColor = Color.SeaShell
-        TxtRecherchePrenom.Location = New Point(558, 171)
+        TxtRecherchePrenom.Location = New Point(519, 162)
         TxtRecherchePrenom.Name = "TxtRecherchePrenom"
         TxtRecherchePrenom.Size = New Size(100, 23)
         TxtRecherchePrenom.TabIndex = 6
         ' 
         ' Label5
         ' 
-        Label5.BackColor = Color.SeaShell
-        Label5.Location = New Point(519, 144)
+        Label5.BackColor = Color.Transparent
+        Label5.Location = New Point(449, 135)
         Label5.Name = "Label5"
-        Label5.Size = New Size(26, 16)
+        Label5.Size = New Size(26, 13)
         Label5.TabIndex = 7
         Label5.Text = "ET"
         ' 
         ' BtnModifier
         ' 
         BtnModifier.BackColor = Color.SeaShell
-        BtnModifier.Location = New Point(1063, 77)
+        BtnModifier.Location = New Point(975, 88)
         BtnModifier.Name = "BtnModifier"
         BtnModifier.Size = New Size(133, 39)
         BtnModifier.TabIndex = 8
@@ -139,7 +139,7 @@ Partial Class GestionMembres
         ' BtnSupprimer
         ' 
         BtnSupprimer.BackColor = Color.SeaShell
-        BtnSupprimer.Location = New Point(1063, 160)
+        BtnSupprimer.Location = New Point(975, 151)
         BtnSupprimer.Name = "BtnSupprimer"
         BtnSupprimer.Size = New Size(133, 42)
         BtnSupprimer.TabIndex = 9
@@ -149,7 +149,7 @@ Partial Class GestionMembres
         ' BtnRechercher
         ' 
         BtnRechercher.BackColor = Color.SeaShell
-        BtnRechercher.Location = New Point(827, 109)
+        BtnRechercher.Location = New Point(733, 121)
         BtnRechercher.Name = "BtnRechercher"
         BtnRechercher.Size = New Size(133, 39)
         BtnRechercher.TabIndex = 10
@@ -190,10 +190,11 @@ Partial Class GestionMembres
         ' 
         ' BtnAjouter
         ' 
-        BtnAjouter.BackColor = Color.SeaShell
-        BtnAjouter.Location = New Point(457, 154)
+        BtnAjouter.BackColor = Color.Transparent
+        BtnAjouter.ForeColor = Color.Black
+        BtnAjouter.Location = New Point(463, 155)
         BtnAjouter.Name = "BtnAjouter"
-        BtnAjouter.Size = New Size(133, 39)
+        BtnAjouter.Size = New Size(115, 39)
         BtnAjouter.TabIndex = 13
         BtnAjouter.Text = "Ajouter"
         BtnAjouter.UseVisualStyleBackColor = False
@@ -291,9 +292,9 @@ Partial Class GestionMembres
         ' BtnRetour
         ' 
         BtnRetour.Image = CType(resources.GetObject("BtnRetour.Image"), Image)
-        BtnRetour.Location = New Point(1713, 785)
+        BtnRetour.Location = New Point(1695, 818)
         BtnRetour.Name = "BtnRetour"
-        BtnRetour.Size = New Size(136, 66)
+        BtnRetour.Size = New Size(126, 46)
         BtnRetour.TabIndex = 20
         BtnRetour.Text = "Button1"
         BtnRetour.UseVisualStyleBackColor = True
